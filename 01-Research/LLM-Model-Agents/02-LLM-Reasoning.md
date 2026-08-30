@@ -30,11 +30,11 @@ A SOC analyst agent can reason through an alert: establish asset criticality, in
 
 **Guardrail:** Enforce least-privilege tool access, immutable audit logs, explicit evidence citations, and human approval for isolation or remediation.
 
-### Enterprise decision support
+### Enterprise Decision Support
 
 For procurement, compliance, or financial analysis, the model can decompose a request into eligibility rules, data sources, exceptions, and decision criteria. Self-consistency is useful when multiple independent reasoning paths converge on the same conclusion; disagreement is a signal for human review rather than automatic action. 
 
-## Key limitations
+## Key Limitations
 
 - **Irrelevant context is harmful.** Adding unrelated information caused a 20+ point performance drop on GSM8K in the cited research; explicitly instructing the model to ignore irrelevant context recovered some performance.  
 - **Self-correction is not trustworthy by itself.** Asking an LLM to review and revise its answer can fix some errors but can also turn correct answers into incorrect ones; reported gains often depend on knowing in advance that the original answer was wrong.  
