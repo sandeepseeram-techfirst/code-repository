@@ -14,3 +14,14 @@ Large language models (LLMs) have revolutionized a wide range of domains. In par
 * Human-agent interaction, personalization, alignment
 * Multi-agent collaboration
 
+### Main techniques covered
+
+**Chain-of-Thought (CoT):** Ask the model to write intermediate steps—such as equations, intermediate facts, or a plan—before the final answer. This makes complex arithmetic, logic, and planning tasks more tractable.
+
+**Self-consistency:** Generate multiple independent reasoning paths, then select the answer supported most often. This reduces the impact of a single flawed chain of thought.
+
+**Tree/structured search:** Explore several candidate reasoning branches, evaluate them, and retain or expand the most promising ones—similar in spirit to search algorithms used in planning and problem solving.
+
+**Decomposition:** Break a difficult problem into smaller, verifiable subproblems; solve each piece, then combine the results.
+
+**Verification and reflection:** Use the model to check its own intermediate work, identify inconsistencies, and revise the reasoning before finalizing an answer.
