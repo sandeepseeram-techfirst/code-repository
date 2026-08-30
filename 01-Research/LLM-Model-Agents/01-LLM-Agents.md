@@ -1,4 +1,4 @@
-## Large Language Model Agents 
+## Large Language Model Agents
 
 Large language models (LLMs) have revolutionized a wide range of domains. In particular, LLMs have been developed as agents to interact with the world and handle various tasks.
 
@@ -25,3 +25,7 @@ Large language models (LLMs) have revolutionized a wide range of domains. In par
 **Decomposition:** Break a difficult problem into smaller, verifiable subproblems; solve each piece, then combine the results.
 
 **Verification and reflection:** Use the model to check its own intermediate work, identify inconsistencies, and revise the reasoning before finalizing an answer.
+
+
+### Practical takeaway
+For an engineering use case—such as an agent triaging an incident or generating a data-pipeline fix—the useful pattern is: state the goal, decompose it, reason over evidence/tool outputs, verify assumptions, then act or answer. The lecture’s key lesson is that more “thinking tokens” and better-structured intermediate reasoning can materially improve task performance, but they do not eliminate hallucination, incorrect premises, or the need for external validation.
