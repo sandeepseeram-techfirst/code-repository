@@ -15,16 +15,15 @@ LLMs can generalize from very few examples when they are shown a **reasoning pro
 | Self-consistency | Samples multiple reasoning paths and selects the most frequent final answer | Financial calculation, data-quality rules, or incident root-cause analysis |
 | Universal Self-Consistency | Lets the model select the most consistent response for non-numeric/free-form output | Drafting policy summaries, incident postmortems, or architecture recommendations |
 
-
 ## Real-world use cases
 
-### SRE incident response
+### SRE Incident Response
 
 An agent receives: “API latency increased after the 14:00 deployment.” A CoT-style workflow should first separate facts from hypotheses: retrieve deployment metadata, inspect error/latency metrics, compare canary versus production, identify changed configuration, and test a rollback in a controlled environment. The deck’s premise-order finding matters here: presenting events in causal or chronological order can materially improve inference.  
 
 **Guardrail:** Do not let the model autonomously execute rollback, restarts, or infrastructure changes. Require evidence, a dry-run, approval, and a reversible action plan.
 
-### Security operations
+### Security Operations
 
 A SOC analyst agent can reason through an alert: establish asset criticality, inspect authentication logs, correlate identity and network events, determine blast radius, and recommend containment.  
 
@@ -42,7 +41,7 @@ For procurement, compliance, or financial analysis, the model can decompose a re
 - **Multi-LLM debate is not automatically better.** The deck reports it performed worse than self-consistency in the discussed setting.  
 - **Reasoning traces are not proof.** A fluent chain of thought can be plausible while containing an invalid inference; it should be treated as an explanation candidate, not ground truth.  
 
-## Engineering implications
+## Engineering Implications
 
 - **Structure inputs deliberately.** Put facts, constraints, and events in a consistent causal or chronological order; remove boilerplate and unrelated context before inference.
 - **Use tools for ground truth.** Delegate arithmetic, SQL, code execution, policy checks, and API calls to deterministic systems; retain LLM reasoning for planning and interpretation.
@@ -51,6 +50,6 @@ For procurement, compliance, or financial analysis, the model can decompose a re
 - **Make reasoning inspectable.** Store the task, retrieved evidence, intermediate steps, tool calls, final answer, confidence signals, and reviewer decision for auditability.
 - **Separate proposal from execution.** An agent may recommend an action, but production systems should enforce authorization, dry-runs, approvals, rate limits, and rollback.
 
-## Practical takeaway
+## Practical Takeaway
 
 For production AI systems, the best pattern is **“LLM plans, tools verify, humans approve consequential actions.”** Chain-of-thought and self-consistency improve reasoning quality, but they do not replace validation, context hygiene, deterministic computation, or access control.
