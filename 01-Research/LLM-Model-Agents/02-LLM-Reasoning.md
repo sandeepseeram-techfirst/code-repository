@@ -50,6 +50,6 @@ For procurement, compliance, or financial analysis, the model can decompose a re
 - **Make reasoning inspectable.** Store the task, retrieved evidence, intermediate steps, tool calls, final answer, confidence signals, and reviewer decision for auditability.
 - **Separate proposal from execution.** An agent may recommend an action, but production systems should enforce authorization, dry-runs, approvals, rate limits, and rollback.
 
-## Practical Takeaway
+## Practical Takeaway 
 
 For production AI systems, the best pattern is **“LLM plans, tools verify, humans approve consequential actions.”** Chain-of-thought and self-consistency improve reasoning quality, but they do not replace validation, context hygiene, deterministic computation, or access control.
