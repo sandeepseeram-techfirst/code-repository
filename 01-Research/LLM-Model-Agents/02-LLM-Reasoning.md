@@ -2,7 +2,7 @@
  
 ## Core Insight
 
-LLMs can generalize from very few examples when they are shown a **reasoning process**, not merely input-output pairs. In the deck’s toy task, a single worked example enables correct last-letter concatenation for a new name, whereas a conventional supervised model would need substantial labeled data.  
+LLMs can generalize from very few examples when they are shown a **reasoning process**, not merely input-output pairs. A single worked example enables correct last-letter concatenation for a new name, whereas a conventional supervised model would need substantial labeled data.  
 
 ## What improves reasoning
 
