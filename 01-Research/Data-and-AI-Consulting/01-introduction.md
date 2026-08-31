@@ -78,4 +78,3 @@ A practical minimum production slice includes:
 
 The engagement succeeds when the client team can operate the system without permanent dependence on the consultant. This requires documentation, runbooks, on-call procedures, observability dashboards, access controls, cost controls, and clear ownership boundaries between data, ML, platform, security, and business teams.
 
-
