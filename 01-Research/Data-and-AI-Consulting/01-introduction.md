@@ -115,7 +115,7 @@ A pragmatic architecture often uses both:
 
 ### RAG is a data-engineering problem
 
-Retrieval-augmented generation depends less on prompt cleverness than on ingestion quality, document parsing, chunking, metadata, freshness, permissions, and retrieval evaluation. The FirstMark landscape explicitly includes unstructured/vector ETL, document parsing, embeddings, RAG pipelines, and AI reliability tooling as a distinct layer. 
+Retrieval-augmented generation depends less on prompt cleverness than on ingestion quality, document parsing, chunking, metadata, freshness, permissions, and retrieval evaluation. The FirstMark landscape explicitly includes unstructured/vector ETL, document parsing, embeddings, RAG pipelines, and AI reliability tooling as a distinct layer.
 
 For an enterprise knowledge assistant, the critical controls are:
 
