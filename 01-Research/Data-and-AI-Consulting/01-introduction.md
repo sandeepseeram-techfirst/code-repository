@@ -1,0 +1,3 @@
+## Data & AI Consulting 
+
+**Data & AI consulting** is the practice of helping organizations turn data assets and AI capabilities into reliable, governed, production-grade business outcomes. It is not merely “building a model”: the core work is aligning business problems, data architecture, ML/LLM systems, platform engineering, security, and operating model so the solution remains useful after the initial pilot. 
