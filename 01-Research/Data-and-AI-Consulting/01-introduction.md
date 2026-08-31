@@ -195,4 +195,4 @@ Strong Data & AI consulting produces four things:
 - **Reliable data foundations:** contracts, lineage, quality tests, ownership, and access controls.
 - **An operating capability:** the client team can monitor, improve, secure, and evolve the system independently.
 
-The central insight is that AI value is created by the **system around the model**: trusted data, robust pipelines, evaluation, governance, platform automation, and clear business ownership. The model is only one component in that system.  
+The central insight is that AI value is created by the **system around the model**: trusted data, robust pipelines, evaluation, governance, platform automation, and clear business ownership. The model is only one component in that system.
