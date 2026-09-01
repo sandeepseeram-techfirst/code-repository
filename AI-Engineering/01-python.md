@@ -15,7 +15,7 @@
 | Containers | AI services must run consistently from laptop to cluster. | Docker, multi-stage builds, health checks, environment variables, resource limits |
 
 The roadmap explicitly places Python alongside HTTP/REST, FastAPI, persistence, Git, containers, and deployment in Level 0, because AI engineering work is largely ordinary production software engineering. 
- 
+
 ## AI-specific Python patterns
 
 ### Typed boundaries
@@ -53,7 +53,7 @@ Key controls: explicit timeouts, bounded retries, idempotency where possible, ci
 
 ### Structured outputs
 
-Do not parse free-form model text with brittle regular expressions when you need machine-actionable results. Request or validate structured JSON, then validate it with Pydantic before passing it downstream.
+Do not parse free-form model text with brittle regular expressions when you need machine-actionable results. Request or validate structured JSON, then validate it with Pydantic before passing it downstream. 
 
 ### Streaming and backpressure
 
