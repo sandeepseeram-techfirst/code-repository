@@ -1,4 +1,4 @@
-**Python for AI Engineering** is the practical Python skill set needed to build reliable, production-grade AI systems—not merely train models. It combines Python fundamentals with data handling, APIs, async I/O, packaging, testing, observability, and cloud-native deployment. The roadmap treats it as the first module of its software-engineering foundation, before LLM APIs, RAG, agents, and LLMOps.
+**Python for AI Engineering** is the practical Python skill set needed to build reliable, production-grade AI systems—not merely train models. It combines Python fundamentals with data handling, APIs, async I/O, packaging, testing, observability, and cloud-native deployment.  
 
 ## What to master
 
