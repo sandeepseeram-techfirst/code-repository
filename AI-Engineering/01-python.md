@@ -53,7 +53,7 @@ Key controls: explicit timeouts, bounded retries, idempotency where possible, ci
 
 ### Structured outputs
 
-Do not parse free-form model text with brittle regular expressions when you need machine-actionable results. Request or validate structured JSON, then validate it with Pydantic before passing it downstream. 
+Do not parse free-form model text with brittle regular expressions when you need machine-actionable results. Request or validate structured JSON, then validate it with Pydantic before passing it downstream.
 
 ### Streaming and backpressure
 
