@@ -1,2 +1,2 @@
-## AI Engineering Bootcamp
+## AI Engineering Workshop 
 
