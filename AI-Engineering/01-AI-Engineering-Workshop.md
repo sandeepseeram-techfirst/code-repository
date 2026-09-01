@@ -1,2 +1,3 @@
-## AI Engineering Workshop 
+# AI Engineering Workshop 
 ## PHASE I - SOFTWARE ENGINEERING 
+
