@@ -14,8 +14,8 @@
 | Observability | Production AI failures often appear as latency, cost, schema, or tool-call failures. | Structured logging, metrics, tracing, correlation IDs, error taxonomies |
 | Containers | AI services must run consistently from laptop to cluster. | Docker, multi-stage builds, health checks, environment variables, resource limits |
 
-The roadmap explicitly places Python alongside HTTP/REST, FastAPI, persistence, Git, containers, and deployment in Level 0, because AI engineering work is largely ordinary production software engineering.  
-
+The roadmap explicitly places Python alongside HTTP/REST, FastAPI, persistence, Git, containers, and deployment in Level 0, because AI engineering work is largely ordinary production software engineering. 
+ 
 ## AI-specific Python patterns
 
 ### Typed boundaries
