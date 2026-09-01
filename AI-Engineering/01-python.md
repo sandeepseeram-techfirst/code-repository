@@ -107,4 +107,4 @@ Build a **document Q&A service without initially relying on an LLM**:
 6. Add request validation, structured logs, metrics, tests, Docker packaging, and a health endpoint.
 7. Add the LLM generation step only after the retrieval and API layers are dependable.
 
-This exercises the exact Python capabilities that later become essential for RAG, agents, evaluation, security, and LLMOps.  
+This exercises the exact Python capabilities that later become essential for RAG, agents, evaluation, security, and LLMOps.
