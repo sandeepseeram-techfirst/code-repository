@@ -1,3 +1,0 @@
-## MARTECH 
-
-**Marketing Technology**
