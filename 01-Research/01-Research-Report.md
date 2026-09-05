@@ -43,7 +43,7 @@ A production-oriented, cloud-agnostic Enterprise AI stack usually has these laye
 The difficult part is usually not choosing a model. It is making the system dependable when real-world inputs are messy, permissions are complex, and failures have business consequences.
 
 - **Data quality and access:** A model cannot reliably answer from data it cannot correctly retrieve or is not authorized to see.
-- **Evaluation:** Accuracy must be measured on task-specific, held-out cases—not only generic public benchmarks. AIMultiple specifically emphasizes holdout-dataset testing to avoid inflated expectations. [aimultiple](https://aimultiple.com/)
+- **Evaluation:** Accuracy must be measured on task-specific, held-out cases—not only generic public benchmarks. AIMultiple specifically emphasizes holdout-dataset testing to avoid inflated expectations.  
 - **Security:** Prompt injection, data leakage, excessive tool permissions, and untrusted content ingestion are core threat surfaces.
 - **Reliability:** Latency, availability, fallback models, idempotency, retries, and graceful degradation matter as much as model quality.
 - **Cost:** Token usage, GPU capacity, retrieval calls, and agent loops can make an apparently useful feature uneconomical at scale.
