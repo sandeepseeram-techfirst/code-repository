@@ -181,4 +181,3 @@ The next section uses **pre-trained architectures and weights**. You learn **how
 6. Language modeling is classification over an **ordered sequence of tokens**.
 7. The path runs from sequence classification to per-token tasks to generation.
 
-*Note: the token-splitting examples above are illustrative. The transcript only says long or nonsensical words get broken into smaller tokens.*
