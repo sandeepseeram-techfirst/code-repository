@@ -50,7 +50,7 @@ Example output from the model card for "Hello I am a [MASK] model":
 | role | "...a role model" |
 | new | "...a new model" |
 
-Each result also includes a **probability**, a **token index**, and the **token string**.
+Each result also includes a **probability**, a **token index**, and the **token string**. 
 
 ***
 
