@@ -39,7 +39,7 @@ The model card is the repo's README. Read these parts:
 ```python
 from transformers import pipeline
 unmasker = pipeline("fill-mask", model="bert-base-uncased")
-unmasker("Hello I'm a [MASK] model.")
+unmasker("Hello I'm a [MASK] model.") 
 ```
 
 Example output from the model card for "Hello I am a [MASK] model":
