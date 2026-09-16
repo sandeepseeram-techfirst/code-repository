@@ -58,7 +58,7 @@ Each result also includes a **probability**, a **token index**, and the **token 
 Using it is easy, so where is the deep learning? The answer is that the pipeline is a wrapper around several parts:
 
 ```
- "Hello I am a [MASK] model."
+ "Hello I am a [MASK] model." 
             │
             ▼
 ┌─────────────────────────┐
