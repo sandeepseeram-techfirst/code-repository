@@ -54,7 +54,7 @@ Image → [Conv] → [Conv] → [Conv] → Flatten → [Dense] → [Dense] → P
                                    1 long vector
 ```
 
-***
+*** 
 
 ## 4. Dense vs. Sparse (Convolutional) Layers
 
