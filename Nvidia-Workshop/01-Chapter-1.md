@@ -167,8 +167,6 @@ Standard classification experience gives a good foundation, but extra machinery 
    └─ 3. FORECASTING           → predict the continuation/response (generation, i.e. LLMs)
 ```
 
-The next section uses **pre-trained architectures and weights**. You learn **how to use** the models first. You learn **how they work** later.
-
 ***
 
 ## 9. Key Takeaways 
@@ -180,4 +178,3 @@ The next section uses **pre-trained architectures and weights**. You learn **how
 5. Training needs differentiability, a loss, and iterative weight updates.
 6. Language modeling is classification over an **ordered sequence of tokens**.
 7. The path runs from sequence classification to per-token tasks to generation.
-
