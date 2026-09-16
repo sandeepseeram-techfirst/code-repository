@@ -171,7 +171,7 @@ The next section uses **pre-trained architectures and weights**. You learn **how
 
 ***
 
-## 9. Key Takeaways
+## 9. Key Takeaways 
 
 1. ML replaces hand-written functions with functions learned from data.
 2. Depth needs nonlinearity between layers.
