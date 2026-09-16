@@ -153,7 +153,7 @@ Language modeling:      sequence   ──► ORDERED SEQUENCE of classes
                         (sentence / paragraph / document)
 ```
 
-Standard classification experience gives a good foundation, but extra machinery is needed. The upcoming sections cover it.
+Standard classification experience gives a good foundation, but extra machinery is needed.  
 
 ***
 
