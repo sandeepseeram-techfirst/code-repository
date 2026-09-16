@@ -16,13 +16,14 @@ Hugging Face Hub
 - Each model works like a **GitHub repo**. It holds weights, a README (the model card), files, and a community discussion tab.
 - Uploaders range from large companies (NVIDIA, Meta, Google) to small practitioner communities who fine-tune big models for custom uses.
 
-***
+*** 
 
 ## 2. The Model Card: google-bert/bert-base-uncased
 
 The model card is the repo's README. Read these parts:
 - What the model is for, who trained it, and its variants.
 - **Intended uses and limitations.** The speaker stresses reading this.
+
 - Example pipeline usage.
 
 | Fact | Value |
