@@ -82,7 +82,7 @@ pixels → edges/small patterns → parts → objects
 
 ***
 
-## 5. Feature Extractor vs. Task Head
+## 5. Feature Extractor vs. Task Head 
 
 ```
 ┌──────────────────────────┐   ┌─────────────────────┐
