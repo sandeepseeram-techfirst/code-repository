@@ -40,8 +40,6 @@ CLASSICAL                          SUPERVISED ML
 - You have enough good data.
 - You can define a good training formulation.
 
- 
-
 ***
 
 ## 3. Running Example: Image Classification
