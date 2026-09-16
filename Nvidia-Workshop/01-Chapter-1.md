@@ -40,7 +40,7 @@ CLASSICAL                          SUPERVISED ML
 - You have enough good data.
 - You can define a good training formulation.
 
-The course focuses on **supervised** learning.
+ 
 
 ***
 
