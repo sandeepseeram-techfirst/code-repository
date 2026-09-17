@@ -12,3 +12,11 @@ Throughout your learning adventure with deep learning, you have probably optimiz
 
 
 **Like vision, language is highly complex and high-dimensional. For instance, a simple 200x200 color image contains 200x200x3 = 120,000 features! Now, consider the even larger number of combinations possible in natural language—it’s enormous! Fortunately, creative techniques and large pre-trained models simplify the problem, providing efficient solutions.** 
+
+## HuggingFace 
+
+HuggingFace is an open-source community that offers simple strategies for accessing, developing, and hosting large deep learning models for testing and deployment. The topics they support span many tasks and modalities. 
+
+**The transformers Package:** Loading in the model requires the use of the transformers package, which is HuggingFace’s primary library for language models. Its name refers to the transformer architecture,   
+
+**Pipelines:** HuggingFace simplifies complex deep learning tasks with its Pipeline API. A pipeline allows you to move from input to output without worrying about the internal workings. 
