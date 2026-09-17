@@ -76,7 +76,7 @@ Using it is easy, so where is the deep learning? The answer is that the pipeline
 └───────────┬─────────────┘
             ▼
  [{"token_str": "fashion", "score": ...}, ...]
- 
+
 ```
 
 - The model proper turns numbers into numbers.
@@ -138,4 +138,4 @@ Before using a model:
 2. A `pipeline()` call bundles a tokenizer, a neural network, and task-specific post-processing.
 3. `config.json` drives how the model is built and overrides library defaults.
 4. BERT-base is only 110M parameters, yet widely used.
-5. Open access means you must check the model card and EULA before production use.
+5. Open access means you must check the model card and EULA before production use. 
