@@ -24,7 +24,7 @@ The model card is the repo's README. Read these parts:
 - What the model is for, who trained it, and its variants.
 - **Intended uses and limitations.** The speaker stresses reading this.
 
-- Example pipeline usage.
+- **Example pipeline usage.**
 
 | Fact | Value |
 |---|---|
