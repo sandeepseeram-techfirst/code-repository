@@ -83,7 +83,8 @@ The answer is that the pipeline is a wrapper around several parts:
 
 - The model proper turns numbers into numbers.
 - The tokenizer and the post-processing handle the natural-language input and output.
-- Post-processing is described as a subset of the model that is **intrinsically task-specific**. It plays the same role as the task head in the image classifier from the last video.
+- Post-processing is described as a subset of the model that is **intrinsically task-specific**. 
+  It plays the same role as the task head in the image classifier  
 - Notebook 1 breaks the pipeline into preprocessing, forward pass, and post-processing so you can see each step.
 
 ***
