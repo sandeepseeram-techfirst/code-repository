@@ -112,8 +112,8 @@ bert-base-uncased/
 Open + easy to upload  ⇒  anyone can publish, anyone can pull
                               │
                               ▼
-   Some models are: research-only / proof-of-concept /
-   not meant for real use
+   Some models are: research-only / proof-of-concept / not meant for real use
+   
 ```
 
 Before using a model:
