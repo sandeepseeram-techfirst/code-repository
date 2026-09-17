@@ -113,7 +113,7 @@ Open + easy to upload  ⇒  anyone can publish, anyone can pull
                               │
                               ▼
    Some models are: research-only / proof-of-concept / not meant for real use
-   
+
 ```
 
 Before using a model:
@@ -123,19 +123,8 @@ Before using a model:
 
 ***
 
-## 7. Course Roadmap
 
-| Stage | Content |
-|---|---|
-| Next | NLP classification tasks |
-| Later | NLP response tasks: question answering, summarization, and others |
-| Also on the Hub | Audio and vision pipelines |
-| Notebook 5 | Diffusers, which is outside the Transformers library |
-| Later | vLLM |
-
-***
-
-## 8. Key Takeaways
+## 7. Key Takeaways
 
 1. The Hub is a GitHub-like registry of weights, configs, and docs.
 2. A `pipeline()` call bundles a tokenizer, a neural network, and task-specific post-processing.
