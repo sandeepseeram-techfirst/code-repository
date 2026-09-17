@@ -9,3 +9,6 @@ Throughout your learning adventure with deep learning, you have probably optimiz
 * When your data started getting intractably high-dimensional, you started using more informed sparsely-connected techniques like convolution to add more control to your reasoning criteria.
 
 * When you realized that you didn't have enough data to properly train your models for each specific task, you got pre-trained components (i.e. VGG-16/ResNet) that were trained on a giant repository of training data and already contained the necessary logic you wanted.
+
+
+**Like vision, language is highly complex and high-dimensional. For instance, a simple 200x200 color image contains 200x200x3 = 120,000 features! Now, consider the even larger number of combinations possible in natural language—it’s enormous! Fortunately, creative techniques and large pre-trained models simplify the problem, providing efficient solutions.** 
