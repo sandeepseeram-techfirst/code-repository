@@ -123,7 +123,6 @@ Before using a model:
 
 ***
 
-
 ## 7. Key Takeaways
 
 1. The Hub is a GitHub-like registry of weights, configs, and docs.
