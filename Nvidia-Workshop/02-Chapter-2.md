@@ -76,6 +76,7 @@ Using it is easy, so where is the deep learning? The answer is that the pipeline
 └───────────┬─────────────┘
             ▼
  [{"token_str": "fashion", "score": ...}, ...]
+ 
 ```
 
 - The model proper turns numbers into numbers.
