@@ -56,7 +56,9 @@ Each result also includes a **probability**, a **token index**, and the **token 
 
 ## 4. What the Pipeline Hides
 
-Using it is easy, so where is the deep learning? The answer is that the pipeline is a wrapper around several parts:
+Using it is easy, so where is the deep learning? 
+
+The answer is that the pipeline is a wrapper around several parts:
 
 ```
  "Hello I am a [MASK] model." 
