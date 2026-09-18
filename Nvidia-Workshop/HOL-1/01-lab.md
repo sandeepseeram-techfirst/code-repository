@@ -133,3 +133,45 @@ unmasker("Hello, Mr. Bert! How is it [MASK]?")
 **GPU:** GPU acceleration is crucial for fast deep learning, especially given the parallel processing demands of deep models. The thousands of CUDA cores in modern NVIDIA GPUs significantly speed up training and inference by performing parallelizable tasks (like high-dimensional matrix multiplication) very quickly.
 
 **GPU RAM:** Large models need to reside in GPU memory for fast inference. Limited GPU RAM can be a bottleneck for using accelerated LLMs, so manage your model sizes accordingly.
+
+%%bash
+echo """
+===================================================
+GPU SPECIFICATION
+==================================================="""
+nvidia-smi
+echo """
+===================================================
+MEMORY SPECIFICATION
+==================================================="""
+free -h
+
+===================================================
+GPU SPECIFICATION
+===================================================
+Thu Dec 24 09:16:55 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 13.0     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          On  |   00000001:00:00.0 Off |                    0 |
+| N/A   41C    P0             68W /  300W |    1439MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
++-----------------------------------------------------------------------------------------+
+
+===================================================
+MEMORY SPECIFICATION
+===================================================
+               total        used        free      shared  buff/cache   available
+Mem:           216Gi       5.0Gi       161Gi        23Mi        51Gi       211Gi
+Swap:             0B          0B          0B
