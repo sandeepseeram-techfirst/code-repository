@@ -53,3 +53,5 @@ unmasker("Hello I'm a [MASK] model.")
   'token_str': 'fine',
   'sequence': "hello i ' m a fine model."}]
 
+### Dissecting The Pipeline
+While the pipeline provides a clean interface—taking strings in and returning a dictionary—it doesn’t give us much insight into what’s happening under the hood. Let’s peel back a layer and examine the approximate inner workings:
