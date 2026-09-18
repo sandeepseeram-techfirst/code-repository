@@ -52,3 +52,4 @@ unmasker("Hello I'm a [MASK] model.")
   'token': 2986,
   'token_str': 'fine',
   'sequence': "hello i ' m a fine model."}]
+
