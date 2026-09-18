@@ -55,3 +55,8 @@ unmasker("Hello I'm a [MASK] model.")
 
 ### Dissecting The Pipeline
 While the pipeline provides a clean interface—taking strings in and returning a dictionary—it doesn’t give us much insight into what’s happening under the hood. Let’s peel back a layer and examine the approximate inner workings:
+
+We can also see that the model primarily consists of two core components:
+
+**Tokenizer:** Converts input strings into a format the model can process.
+**Model:** The deep learning engine that transforms input tensors into output tensors.
