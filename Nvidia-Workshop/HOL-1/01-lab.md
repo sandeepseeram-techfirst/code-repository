@@ -20,3 +20,35 @@ HuggingFace is an open-source community that offers simple strategies for access
 **The transformers Package:** Loading in the model requires the use of the transformers package, which is HuggingFace’s primary library for language models. Its name refers to the transformer architecture,   
 
 **Pipelines:** HuggingFace simplifies complex deep learning tasks with its Pipeline API. A pipeline allows you to move from input to output without worrying about the internal workings. 
+
+
+from transformers import pipeline
+
+## Loading in the pipeline and predict the mask fill (example from model card)
+unmasker = pipeline(
+    'fill-mask', 
+    model='bert-base-uncased',
+    device='cuda',  ## Feel free to use GPU. For such a small model, not necessary
+)
+unmasker("Hello I'm a [MASK] model.")
+
+[{'score': 0.10731087625026703,
+  'token': 4827,
+  'token_str': 'fashion',
+  'sequence': "hello i ' m a fashion model."},
+ {'score': 0.08774493634700775,
+  'token': 2535,
+  'token_str': 'role',
+  'sequence': "hello i ' m a role model."},
+ {'score': 0.053383927792310715,
+  'token': 2047,
+  'token_str': 'new',
+  'sequence': "hello i ' m a new model."},
+ {'score': 0.04667212441563606,
+  'token': 3565,
+  'token_str': 'super',
+  'sequence': "hello i ' m a super model."},
+ {'score': 0.027095848694443703,
+  'token': 2986,
+  'token_str': 'fine',
+  'sequence': "hello i ' m a fine model."}]
