@@ -1,4 +1,4 @@
-## Deep Learning
+## Deep Learning 
 
 Throughout your learning adventure with deep learning, you have probably optimized a variety of models for tasks like classification and regression. In order, you probably advanced in something like the following:
 
