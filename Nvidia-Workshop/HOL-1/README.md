@@ -8,6 +8,10 @@ The **NVIDIA A100** is a data-center Tensor Core GPU built on the Ampere archite
 
 **Orchestration is the application layer.** Value comes from composing endpoints (models, tools, services) rather than relying on a single model. LangChain-style chains and agents are the pattern.
 
-
+## Encoder vs. Decoder Models
 
 1. GPT is a decoder model. The "G" stands for Generative, and GPT is built from a stack of transformer decoder blocks. 
+
+### Encoder: the reader
+Imagine reading a whole sentence before you answer a question about it. An encoder works that way. Every word can look at every other word, both before and after it, so the model builds a full understanding of the text. 
+**BERT is the classic example. It is good at sentiment detection, question answering, search and embeddings.**
