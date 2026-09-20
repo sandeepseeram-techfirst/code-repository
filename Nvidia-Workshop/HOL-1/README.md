@@ -7,3 +7,7 @@ The **NVIDIA A100** is a data-center Tensor Core GPU built on the Ampere archite
 **Software interfaces matter**. Production LLM apps depend on structured I/O, such as tool or function calling and API integration, so models can interact reliably with other systems.
 
 **Orchestration is the application layer.** Value comes from composing endpoints (models, tools, services) rather than relying on a single model. LangChain-style chains and agents are the pattern.
+
+
+
+1. GPT is a decoder model. The "G" stands for Generative, and GPT is built from a stack of transformer decoder blocks. 
