@@ -15,3 +15,7 @@ The **NVIDIA A100** is a data-center Tensor Core GPU built on the Ampere archite
 ### Encoder: the reader
 Imagine reading a whole sentence before you answer a question about it. An encoder works that way. Every word can look at every other word, both before and after it, so the model builds a full understanding of the text. 
 **BERT is the classic example. It is good at sentiment detection, question answering, search and embeddings.**
+
+### Decoder: the writer
+Imagine a friend who writes a story one word at a time and can't peek at words they haven't written yet. A decoder works that way. Each word can only look at the words before it. The model predicts the next token, adds it to the text, and repeats.
+**This is why GPT-style models suit chat, writing and code.** 
