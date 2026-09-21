@@ -19,3 +19,5 @@ Imagine reading a whole sentence before you answer a question about it. An encod
 ### Decoder: the writer
 Imagine a friend who writes a story one word at a time and can't peek at words they haven't written yet. A decoder works that way. Each word can only look at the words before it. The model predicts the next token, adds it to the text, and repeats.
 **This is why GPT-style models suit chat, writing and code.** 
+
+The original Transformer had both parts. The encoder reads the input, and the decoder writes the output while looking back at what the encoder understood. This design suits translation. GPT dropped the encoder and kept only the decoder.
