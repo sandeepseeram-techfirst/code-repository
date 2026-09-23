@@ -1,5 +1,3 @@
-
-
 We can also see that the model primarily consists of two core components:
 
 **Tokenizer:** Converts input strings into a format the model can process.
@@ -21,3 +19,5 @@ GPU: GPU acceleration is crucial for fast deep learning, especially given the pa
 
 GPU RAM: Large models need to reside in GPU memory for fast inference. Limited GPU RAM can be a bottleneck for using accelerated LLMs, so manage your model sizes accordingly.
 
+
+* The pipeline converts data to and from tensor representations via the preprocess and postprocess stages. 
