@@ -20,4 +20,4 @@ GPU: GPU acceleration is crucial for fast deep learning, especially given the pa
 GPU RAM: Large models need to reside in GPU memory for fast inference. Limited GPU RAM can be a bottleneck for using accelerated LLMs, so manage your model sizes accordingly.
 
 
-* The pipeline converts data to and from tensor representations via the preprocess and postprocess stages. 
+* The pipeline converts data to and from tensor representations via the preprocess and postprocess stages. In preprocess, the tokenizer converts the input string into a series of tokens — symbolic representations of words, letters, or subwords — that function as basic building blocks of a sentence. This tokenization process is fundamental to all large language models since it gives us something to latch onto.
