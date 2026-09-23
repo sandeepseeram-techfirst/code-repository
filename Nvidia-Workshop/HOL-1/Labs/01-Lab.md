@@ -24,7 +24,7 @@ It's a sanity check that your environment works.
 ## 3. Clearing GPU memory
 
 ### Why it matters
-A Python kernel holds on to GPU memory for as long as it lives. That includes loaded models, tensors and CUDA contexts. LLM notebooks load large models, so a leftover model from one notebook can cause out-of-memory errors in the next one. Memory is also not reliably freed by `del model` alone, because of lingering references and PyTorch's caching allocator. The reliable fix is to end the process that owns the GPU memory.
+A Python kernel holds on to GPU memory for as long as it lives. That includes loaded models, tensors and CUDA contexts. LLM notebooks load large models, so a leftover model from one notebook can cause out-of-memory errors in the next one. Memory is also not reliably freed by `del model` alone, because of lingering references and PyTorch's caching allocator. The reliable fix is to end the process that owns the GPU memory. 
 
 ### Three methods
 | Method | Type | How |
