@@ -40,7 +40,7 @@ The notebook labels method 3 a soft reset. In practice it is closer to method 1,
 ```python
 import IPython
 app = IPython.Application.instance()
-app.kernel.do_shutdown(True) 
+app.kernel.do_shutdown(True)  
 ```
 
 - `IPython.Application.instance()` returns the running IPython application singleton. Inside a Jupyter kernel, that object holds the kernel.
