@@ -47,3 +47,17 @@ The LLM solution is to do something between those two options:
 Allow reasoning to be done on each token (Token-Level Reasoning), but also allow for small opportunities in which the network can consider the sequence as a whole (Sequence-Level Reasoning)!
 
 That's where the transformer components come in! 
+
+
+Transformer Attention
+Transformers, introduced in the 2017 paper Attention Is All You Need, have become central to state-of-the-art language models. This architecture uses an attention mechanism to create an interface where the other entries of the sequence can communicate semantic information to other tokens in the series.
+
+The formulation goes as follows: If we have semantic and positional information present in our embeddings, we can train a mapping from our embeddings into three semantic spaces 
+, 
+, and 
+:
+
+ (Key) and 
+ (Query) are arguments to a similarity function (recall scaled softmax attention) to guage how much weight should be given between any pair of sequence entries in the input.
+
+ (Value) is the information that should pass through to the next component, and is weighted by SoftmaxAttention(Key, Query) to produce an output that is positionally and semantically motivated.
