@@ -25,3 +25,8 @@ GPU RAM: Large models need to reside in GPU memory for fast inference. Limited G
 * Word Embeddings: Semantic vectors representing the input tokens.
 Position Embeddings: Semantic vectors representing the position of the words.
 Token Type Embedding: Semantic vectors representing whether the token belongs to the first or second sentence.
+
+
+The LayerNorm layer normalizes the data flowing through it so that each minibatch subscribes to a similar distribution. You've probably seen BatchNorm from computer vision; this has a similar logic, but now the normalization covers the layer outputs instead of the batch. For some more discussion, we found the PowerNorm paper helpful.
+
+The Dropout layer just masks out some of the values during training. You've probably seen this before, and the logic is the same as usual; prevent over-reliance on a selection of features and distribute the logic throughout the network.
