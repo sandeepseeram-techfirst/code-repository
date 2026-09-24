@@ -61,3 +61,9 @@ The formulation goes as follows: If we have semantic and positional information 
  (Query) are arguments to a similarity function (recall scaled softmax attention) to guage how much weight should be given between any pair of sequence entries in the input.
 
  (Value) is the information that should pass through to the next component, and is weighted by SoftmaxAttention(Key, Query) to produce an output that is positionally and semantically motivated.
+
+
+ Masked Language Modeling (MLM)
+Training Goal: Recover the original tokens.
+Augmentation: Among the training data, replace some of the tokens with [MASK] and swap some more with random tokens.
+Objective: Gain bidirectional reasoning skills for per-token tasks.
