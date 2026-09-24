@@ -71,3 +71,14 @@ Objective: Gain bidirectional reasoning skills for per-token tasks.
 
 Zero-Shot Inference: A model is asked to predict things that it was never specifically trained to predict.
 Few-Shot Inference: A model is asked to predict things that have come up in training (or are exemplified in the context), but the amount of training done on this category of data is aggressively limited.
+
+
+Token-Level Predictions
+Generate predictions for every entry in the sequence.
+Great for 1-to-1 token conversion or selection tasks, including Range Prediction for generating subsets.
+Sequence-Level Prediction
+Pull passage-level data by taking the values from a specific sequence entry and pulling out insight from it.
+Great for semantic analysis and passage classification.
+Multi-Query Prediction
+Query the encoder architecture multiple times over to generate a number of sequence-level predictions.
+Useful for generating an unbounded number of realizations, one generation at a time.
