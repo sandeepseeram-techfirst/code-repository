@@ -30,3 +30,20 @@ Token Type Embedding: Semantic vectors representing whether the token belongs to
 The LayerNorm layer normalizes the data flowing through it so that each minibatch subscribes to a similar distribution. You've probably seen BatchNorm from computer vision; this has a similar logic, but now the normalization covers the layer outputs instead of the batch. For some more discussion, we found the PowerNorm paper helpful.
 
 The Dropout layer just masks out some of the values during training. You've probably seen this before, and the logic is the same as usual; prevent over-reliance on a selection of features and distribute the logic throughout the network.
+
+
+To summarize the key points of the LLM intake strategy:
+
+A passage is tokenized into an ordered sequence of tokens (unique class instances).
+The tokens are embedded into a vector that captures useful semantic features (meaning, position, etc).
+With this, we have some obvious options for how to reason about our data:
+
+Token-by-token reasoning: Treat each token in isolation (like classification tasks).
+Problem: Tokens need to understand the context of other tokens in the sequence.
+Dense layer approach: Reason about the sequence as a whole by combining all tokens at once.
+Problem: Creates an intractable neural network.
+The LLM solution is to do something between those two options:
+
+Allow reasoning to be done on each token (Token-Level Reasoning), but also allow for small opportunities in which the network can consider the sequence as a whole (Sequence-Level Reasoning)!
+
+That's where the transformer components come in! 
