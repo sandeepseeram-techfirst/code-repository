@@ -67,3 +67,7 @@ The formulation goes as follows: If we have semantic and positional information 
 Training Goal: Recover the original tokens.
 Augmentation: Among the training data, replace some of the tokens with [MASK] and swap some more with random tokens.
 Objective: Gain bidirectional reasoning skills for per-token tasks.
+
+
+Zero-Shot Inference: A model is asked to predict things that it was never specifically trained to predict.
+Few-Shot Inference: A model is asked to predict things that have come up in training (or are exemplified in the context), but the amount of training done on this category of data is aggressively limited.
