@@ -82,3 +82,7 @@ Great for semantic analysis and passage classification.
 Multi-Query Prediction
 Query the encoder architecture multiple times over to generate a number of sequence-level predictions.
 Useful for generating an unbounded number of realizations, one generation at a time.
+
+
+Encoder-Decoder Models (e.g., Flan-T5): These models first encode the input into a fixed representation and then decode it into a new, ordered sequence. For example, in translation, the encoder understands the source sentence, while the decoder generates the translated sentence.
+Decoder-Only Models (e.g., GPT-2): Unlike encoder-decoder models, decoder-only models predict tokens based on previous context and excel at tasks that where the input and output distributions blur together, such as in open-ended text generation and dialogue systems.
