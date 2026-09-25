@@ -112,7 +112,7 @@ Ground truth ──────────────────────�
                      (follow the gradient downhill)
 ```
 
-**Loss landscape:**
+**Loss landscape:** 
 
 ```
 Loss
@@ -133,7 +133,7 @@ Loss
 
 ***
 
-## 7. Framing Language as a Modeling Problem
+## 7. Framing Language as a Modeling Problem 
 
 Language is **classes in a sequence**.
 
