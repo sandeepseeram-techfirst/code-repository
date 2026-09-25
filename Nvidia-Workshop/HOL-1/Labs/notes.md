@@ -86,3 +86,27 @@ Useful for generating an unbounded number of realizations, one generation at a t
 
 Encoder-Decoder Models (e.g., Flan-T5): These models first encode the input into a fixed representation and then decode it into a new, ordered sequence. For example, in translation, the encoder understands the source sentence, while the decoder generates the translated sentence.
 Decoder-Only Models (e.g., GPT-2): Unlike encoder-decoder models, decoder-only models predict tokens based on previous context and excel at tasks that where the input and output distributions blur together, such as in open-ended text generation and dialogue systems.
+
+
+Machine Translation is the task of automatically translating text from one language to another using software. While the term may sound straightforward, machine translation is an extremely complex task that requires models to understand and generate languages with vastly different grammar, syntax, word order, and even cultural nuances.
+
+For instance, translating from a language like Japanese, which often places the verb at the end of the sentence, to English, which follows a subject-verb-object (SVO) structure, can be tricky. Additionally, languages often have unique idiomatic expressions and contextual meanings that must be accurately captured by the model.
+
+Shifting from Encoders to Decoders
+The complexity of translation arises from the need to not just understand the source language (encoding) but also to generate a fluent and coherent translation in the target language (decoding). This is where encoder-decoder models shine. For natural language specifically:
+
+The encoder processes the source language sentence, turning it into a fixed representation that captures its meaning.
+The decoder takes this representation and generates the translated sentence in the target language, word by word.
+This combination allows the model to first "understand" the meaning of a sentence before attempting to "generate" the translation. Such a structured approach leads to more accurate translations, especially in languages with drastically different sentence structures.
+
+However, for other generative tasks, like creating open-ended text or dialogues, we can bypass the need for a fixed input representation and instead rely on a model that generates outputs one token at a time. This leads us to the next section, where we explore decoder-only models like GPT-2, which are designed for these more open-ended tasks.
+
+
+Why Decoder-Only Models?
+GPT-2 is an example of a decoder-only model, which is designed for autoregressive text generation. Unlike encoder-decoder models, which use a separate encoder to understand the input, decoder-only models generate text one token at a time. The model is trained to predict the next token in a sequence based on the previous ones, a process known as autoregression.
+
+How Does Autoregressive Generation Work?
+The model is given an initial prompt like "Hello world,".
+It predicts the most likely next token based on the prompt.
+The predicted token is added to the input sequence, and the process is repeated until the model generates a complete output.
+This method allows the model to generate open-ended sequences without needing a fixed input context, making it ideal for tasks like dialogue generation, storytelling, and text completion.
