@@ -46,7 +46,7 @@ app.kernel.do_shutdown(True)
 - `IPython.Application.instance()` returns the running IPython application singleton. Inside a Jupyter kernel, that object holds the kernel.
 - `app.kernel` is the active `ipykernel` instance.
 - `do_shutdown(True)` shuts the kernel down. The `True` argument is the `restart` flag, so the kernel restarts automatically instead of staying dead.
-- When the process dies, the OS and CUDA driver reclaim all of its GPU allocations. The restarted kernel starts clean, with no variables, imports or loaded models.
+- When the process dies, the OS and CUDA driver reclaim all of its GPU allocations. The restarted kernel starts clean, with no variables, imports or loaded models. 
  
 
  
