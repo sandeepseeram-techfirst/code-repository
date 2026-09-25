@@ -110,3 +110,6 @@ The model is given an initial prompt like "Hello world,".
 It predicts the most likely next token based on the prompt.
 The predicted token is added to the input sequence, and the process is repeated until the model generates a complete output.
 This method allows the model to generate open-ended sequences without needing a fixed input context, making it ideal for tasks like dialogue generation, storytelling, and text completion.
+
+
+An inference server acts as a centralized service for managing and interacting with models. Instead of having each user or environment load the model separately, the server handles the loading, optimization, and serving of the model, allowing other environments to interact with it as needed. This allows us to serve large or resource-intensive models efficiently and distribute their capabilities to multiple downstream processes - even those with heavily-limited GPU resources - as long as they can connect to a port and receive data.
