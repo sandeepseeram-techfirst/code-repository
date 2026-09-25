@@ -113,3 +113,14 @@ This method allows the model to generate open-ended sequences without needing a 
 
 
 An inference server acts as a centralized service for managing and interacting with models. Instead of having each user or environment load the model separately, the server handles the loading, optimization, and serving of the model, allowing other environments to interact with it as needed. This allows us to serve large or resource-intensive models efficiently and distribute their capabilities to multiple downstream processes - even those with heavily-limited GPU resources - as long as they can connect to a port and receive data.
+
+Typically, this process involves the following steps:
+
+Load and prepare the model. The server downloads the model and configuration files into a shared location, ensuring all required resources are accessible.
+Optimize the model. For efficiency, the server may convert the model to use lower-precision formats (e.g., FP16 or INT8), which reduce memory usage and improve runtime performance without significant loss in accuracy.
+Integrate an inference pipeline. The server organizes the model and its configurations into a functional pipeline that handles input processing, inference, and output generation efficiently.
+Optimize the pipeline. The server replaces parts of the pipeline with more optimized interfaces - such as fused kernels, lower-assumptions strategies, and removed communication buffers - to maximize real-world performance and minimize cost/inefficiency.
+Expose the model via a consistent interface. The server creates API endpoints for accessing the model, ensuring they are:
+Standard: Follow well-known protocols to allow easy integration and compatibility with client tools.
+Independent: Handle multiple requests in isolation, ensuring a consistent experience regardless of concurrent usage.
+Scalable: Manage simultaneous requests effectively, preventing bottlenecks or crashes during heavy usage.
