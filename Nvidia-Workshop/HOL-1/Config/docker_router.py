@@ -31,7 +31,7 @@ async def read_root():
     return True
 
 
-@app.get("/containers")
+@app.get("/containers") 
 async def list_containers():
     """A listing route. Lists current set of containers"""
     containers = client.containers.list(all=True)
