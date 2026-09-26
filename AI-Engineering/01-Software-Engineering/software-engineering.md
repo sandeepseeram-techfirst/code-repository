@@ -11,4 +11,4 @@ Production AI work is mostly software engineering: reliable APIs, data handling,
 | Persistence         | PostgreSQL basics, Redis, object storage concepts, migrations                    | Conversation state, feature stores, artifacts, caches       |
 | Testing             | pytest, fixtures, mocks, contract tests, load tests                              | Prevent regressions in retrieval, tools, and integrations   |
 | Packaging & ops     | Docker, structured logging, tracing, metrics, secrets, CI/CD                     | Ship AI services with SRE-grade reliability                 |
-| AI libraries        | openai/provider SDKs, Hugging Face, PyTorch, LangChain/LangGraph as needed       | Integrate models without coupling the product to one vendor |
+| AI libraries        | openai/provider SDKs, Hugging Face, PyTorch, LangChain/LangGraph as needed       | Integrate models without coupling the product to one vendor | 
