@@ -23,7 +23,7 @@ def softmax_similarity(x1, x2):
 def plot_mtx(matrix, name='', tokens=[]):
     """Compute similarity matrix for embeddings."""
     # Plot similarity matrix
-    plt.figure(figsize=(10, 8))
+    plt.figure(figsize=(10, 8)) 
     label_dict = {} if tokens is None else {'xticklabels' : tokens, 'yticklabels': tokens}
     sns.heatmap(
         np.round(matrix.detach().numpy(), 3),
