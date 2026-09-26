@@ -27,7 +27,7 @@ class MyMlmPipeline(FillMaskPipeline):
         output_tensors = self.forward(input_tensors)
         if verbose: print('forward outputs:\n', output_tensors, '\n')
         output = self.postprocess(output_tensors)
-        return output 
+        return output
     """
     
     ### CASE 2: Uncomment out the manual overrides below to verify the pipeline still works
