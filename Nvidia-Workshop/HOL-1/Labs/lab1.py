@@ -6,4 +6,4 @@ unmasker = pipeline(
     model='bert-base-uncased',
     device='cuda',  ## Feel free to use GPU. For such a small model, not necessary
 )
-unmasker("Hello I'm a [MASK] model.") 
+unmasker("Hello I'm a [MASK] model.")
