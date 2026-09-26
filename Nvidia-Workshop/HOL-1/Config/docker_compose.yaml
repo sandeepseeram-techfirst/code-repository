@@ -8,7 +8,7 @@ version: '2.3'
 ## Volume shared by frontend and assessment microservices. Frontend must write a file 
 ## for the assessment microservice to give you credit. Good luck!!
 volumes:
-  assessment_results:
+  assessment_results: 
   synth:
 
 # `services` defines the containers you want to run. There will always be at least 2:
