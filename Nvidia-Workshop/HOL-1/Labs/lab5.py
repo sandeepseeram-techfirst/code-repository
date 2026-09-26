@@ -33,4 +33,4 @@ def plot_mtx(matrix, name='', tokens=[]):
     )
     plt.title(f"Embedding {name} Matrix")
     plt.yticks(rotation=0)
-    plt.show()
+    plt.show() 
