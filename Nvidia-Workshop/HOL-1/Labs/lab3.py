@@ -9,4 +9,4 @@ print("Encoding:", x := unmasker.tokenizer.encode(msg))   ## See special tokens 
 print("Decoding:", x := unmasker.tokenizer.decode(x))     ## See decoding
 
 ## Specifying multiple sentences
-unmasker.tokenizer("Hello world!", "Have a great day!")
+unmasker.tokenizer("Hello world!", "Have a great day!") 
