@@ -8,7 +8,7 @@ classifier = pipeline(
 
 # 1) Model card example
 seq = "one day I will see the world"
-print(classifier(seq, ["travel", "cooking", "dancing"]))
+print(classifier(seq, ["travel", "cooking", "dancing"])) 
 
 # 2) Multi-label: several classes can be true at once
 print(classifier(seq, ["travel", "cooking", "dancing", "exploration"], multi_label=True))
