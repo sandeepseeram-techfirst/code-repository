@@ -13,5 +13,6 @@ The FDAP stack is an open-source, columnar data architecture made up of Flight, 
 • Ecosystem interoperability: External engines—such as DuckDB, Spark, Snowflake, pandas, or BI clients—can read Parquet or speak Flight SQL without bespoke connectors.
 • Lower build cost & shared governance: Teams spend engineering cycles on domain logic (like time-series compaction or indexing) rather than building a database core from scratch.
 
-
+### Real World Use Case Scenario 
 InfluxDB 3 is built in Rust and the FDAP stack—Flight, DataFusion, Arrow, and Parquet—leveraging Apache-backed technologies to efficiently ingest, store, and analyze time series data at any scale.
+
