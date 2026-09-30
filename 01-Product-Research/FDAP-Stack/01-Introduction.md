@@ -17,5 +17,3 @@ The FDAP stack is an open-source, columnar data architecture made up of Flight, 
 InfluxDB 3 is built in Rust and the FDAP stack—Flight, DataFusion, Arrow, and Parquet—leveraging Apache-backed technologies to efficiently ingest, store, and analyze time series data at any scale.
 
 The stack’s central idea is to use a shared columnar model across components, reducing conversion overhead and letting engineers focus on workload-specific features rather than rebuilding query infrastructure.
-
- 
