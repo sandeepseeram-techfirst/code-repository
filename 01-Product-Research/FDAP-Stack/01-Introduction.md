@@ -8,4 +8,7 @@ The FDAP stack is an open-source, columnar data architecture made up of Flight, 
 • Arrow (memory): Apache Arrow defines the standardized in-memory columnar layout so operators and libraries can share data with minimal copying or conversion.
 • Parquet (disk / interchange): Apache Parquet provides compressed, columnar storage on disk or object stores (and pairs well with table formats like Apache Iceberg) for interoperability with external tools.
 
-
+### Use Cases 
+• No format translation tax: Keeping one columnar mental model from storage to network to execution avoids repeated row/column conversions.
+• Ecosystem interoperability: External engines—such as DuckDB, Spark, Snowflake, pandas, or BI clients—can read Parquet or speak Flight SQL without bespoke connectors.
+• Lower build cost & shared governance: Teams spend engineering cycles on domain logic (like time-series compaction or indexing) rather than building a database core from scratch.
