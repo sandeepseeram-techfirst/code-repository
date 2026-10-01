@@ -19,3 +19,4 @@ Those extension points matter more than raw execution speed. Time series work ra
 Parquet is a compressed columnar file format that almost every analytic tool can read. Within the FDAP stack it serves as the interchange layer, the format you reach for when data needs to leave one system and be understood by another without an ETL pipeline in between.
 
 Data exported from InfluxDB 3 as Parquet can be queried by Spark, DuckDB, Snowflake, Presto, or a pandas script, with no proprietary reader and no license attached to the files.
+
