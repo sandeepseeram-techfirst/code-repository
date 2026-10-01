@@ -2,6 +2,7 @@
 
 ### Apache Arrow
 Arrow is a columnar in-memory format. Every system that speaks Arrow represents a batch of records the same way in ram, which means data can pass between a query engine, a client library, and an analysis tool without anyone paying a conversion cost.
+
 Columnar layout also suits how analytic queries actually read data. A query that touches three columns out of two hundred reads three columns, and modern CPUs can process those values in vectorized batches rather than row by row.
 
 ### Apache Arrow Flight
