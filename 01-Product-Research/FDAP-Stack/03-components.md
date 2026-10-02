@@ -11,7 +11,7 @@ Flight is an RPC framework for moving Arrow data across a network. Because both 
 Flight SQL adds a standard interface for submitting SQL and retrieving results, so a client written for one Flight SQL database works against another with minimal change. InfluxDB 3 exposes Flight SQL alongside HTTP APIs, which is how the Python, Go, Java, C#, JavaScript, and Rust client libraries all reach the same query path.
 
 ### Apache DataFusion
-DataFusion is a query engine written in Rust that uses Arrow as its memory model. It handles SQL parsing, logical planning, optimization, and vectorized execution, and it exposes extension points at every stage.
+DataFusion is a query engine written in Rust that uses Arrow as its memory model. It handles SQL parsing, logical planning, optimization, and vectorized execution, and it exposes extension points at every stage. 
 
 Those extension points matter more than raw execution speed. Time series work raises planning problems a general SQL engine never has to solve. Overlapping data has to be deduplicated as it arrives, and time filters have to push deep enough into the plan to eliminate entire files before they are read. DataFusion lets InfluxDB supply its own operators and optimizer rules for that work while inheriting everything else. Andrew Lamb of InfluxData describes DataFusion as LLVM for databases. LLVM is the reusable compiler backend that Clang, Rust, and Swift are all built on, so the people designing those languages could focus on language design instead of writing an optimizer and code generator from scratch. DataFusion serves the same purpose for analytic systems. You bring the domain knowledge, and the framework handles the machinery every query engine needs.
 
