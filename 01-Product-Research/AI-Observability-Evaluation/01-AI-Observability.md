@@ -13,3 +13,14 @@ In production, they work as a tight loop: traces surface real failures, those fa
 | **Typical catches** | Timeouts, loops, cost spikes, tool errors | Wrong answers, bad tool picks, regressions |
 | **Primary cadence** | Continuous on live traffic | Offline in CI/pre-release; sampled online |
 
+
+### Core Building Blocks
+
+• Tracing & spans: Group an entire task into a trace and break each step—prompt assembly, retrieval, model call, tool invocation—into spans (and multi-turn chats into threads).
+• Operational telemetry: Latency (median/P99), token counts, spend, retries, timeouts, and infrastructure health—keep these separate from quality scores so a slow run isn't confused with a wrong answer.
+
+• Evaluation layers:
+	• Offline evals: Run curated datasets in CI/CD before shipping to catch regressions and compare versions.
+	• Online evals: Score live production traffic (often sampled or gated to high-risk traces to control cost) and flag drift.
+	• Scorers: Deterministic code checks, RAG/groundedness metrics (context relevance, faithfulness), LLM-as-a-judge for semantic grading, and human annotations.
+	• Agent-specific checks: Tool-call accuracy, trajectory/state validation, and full-thread grading when individual turns look fine but the conversation loses state.
