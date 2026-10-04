@@ -12,3 +12,4 @@ In production, they work as a tight loop: traces surface real failures, those fa
 | **Main artifacts** | Traces, spans, metrics, logs | Scores, pass rates, regression reports |
 | **Typical catches** | Timeouts, loops, cost spikes, tool errors | Wrong answers, bad tool picks, regressions |
 | **Primary cadence** | Continuous on live traffic | Offline in CI/pre-release; sampled online |
+
