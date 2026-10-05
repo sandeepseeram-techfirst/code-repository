@@ -25,3 +25,9 @@ In production, they work as a tight loop: traces surface real failures, those fa
 	• Scorers: Deterministic code checks, RAG/groundedness metrics (context relevance, faithfulness), LLM-as-a-judge for semantic grading, and human annotations.
 	• Agent-specific checks: Tool-call accuracy, trajectory/state validation, and full-thread grading when individual turns look fine but the conversation loses state.
 
+
+### Common Tooling Stack
+
+• Instrumentation & gateways: OpenTelemetry SDKs, OpenLLMetry, OpenLIT, and AI gateways (for routing, budgets, and failover).
+• LLM-native & eval platforms: Langfuse, LangSmith, Arize (AX/Phoenix), Pydantic Logfire, Braintrust, and Confident AI.
+• Enterprise APM & metrics: Datadog, Dynatrace, New Relic, and Prometheus/Grafana stacks when your org already standardizes there.
