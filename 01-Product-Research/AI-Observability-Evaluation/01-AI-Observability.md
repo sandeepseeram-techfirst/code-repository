@@ -16,8 +16,8 @@ In production, they work as a tight loop: traces surface real failures, those fa
 
 ### Core Building Blocks
 
-• Tracing & spans: Group an entire task into a trace and break each step—prompt assembly, retrieval, model call, tool invocation—into spans (and multi-turn chats into threads).
-• Operational telemetry: Latency (median/P99), token counts, spend, retries, timeouts, and infrastructure health—keep these separate from quality scores so a slow run isn't confused with a wrong answer. 
+• **Tracing & spans:** Group an entire task into a trace and break each step—prompt assembly, retrieval, model call, tool invocation—into spans (and multi-turn chats into threads).
+• **Operational telemetry:** Latency (median/P99), token counts, spend, retries, timeouts, and infrastructure health—keep these separate from quality scores so a slow run isn't confused with a wrong answer. 
 
 • Evaluation layers:
 	• Offline evals: Run curated datasets in CI/CD before shipping to catch regressions and compare versions.
