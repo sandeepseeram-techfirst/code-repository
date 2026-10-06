@@ -23,7 +23,7 @@ In production, they work as a tight loop: traces surface real failures, those fa
 	• Offline evals: Run curated datasets in CI/CD before shipping to catch regressions and compare versions.
 	• Online evals: Score live production traffic (often sampled or gated to high-risk traces to control cost) and flag drift.
 	• Scorers: Deterministic code checks, RAG/groundedness metrics (context relevance, faithfulness), LLM-as-a-judge for semantic grading, and human annotations.
-	• Agent-specific checks: Tool-call accuracy, trajectory/state validation, and full-thread grading when individual turns look fine but the conversation loses state.
+	• Agent-specific checks: Tool-call accuracy, trajectory/state validation, and full-thread grading when individual turns look fine but the conversation loses state. 
 
 
 ### Common Tooling Stack
