@@ -6,7 +6,7 @@ In production, they work as a tight loop: traces surface real failures, those fa
 
 **Observability** is about understanding what’s happening inside your AI agent by looking at external signals like logs, metrics, and traces. For AI agents, this means tracking actions, tool usage, model calls, and responses to debug and improve agent performance.
 
-## Observability vs. Evaluation
+## Observability vs. Evaluation 
 
 | Dimension | Observability | Evaluation |
 |---|---|---|
