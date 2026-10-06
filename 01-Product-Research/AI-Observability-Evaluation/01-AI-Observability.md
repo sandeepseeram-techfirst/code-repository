@@ -4,6 +4,8 @@ AI Observability tracks what an LLM or agent actually did during a run (traces, 
 
 In production, they work as a tight loop: traces surface real failures, those failures feed test datasets, and evaluations gate releases before users hit the same bug again.
 
+**Observability** is about understanding what’s happening inside your AI agent by looking at external signals like logs, metrics, and traces. For AI agents, this means tracking actions, tool usage, model calls, and responses to debug and improve agent performance.
+
 ## Observability vs. Evaluation
 
 | Dimension | Observability | Evaluation |
