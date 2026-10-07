@@ -44,7 +44,7 @@ The Gartner description emphasizes connecting monitoring data back into evaluati
 
 That loop is valuable because testing only a fixed set of examples may miss problems that appear in real usage. Conversely, monitoring alone can reveal that something went wrong without providing a consistent way to test a fix.
 
-### A simple example
+### A simple example 
 
 Imagine an AI assistant that answers questions about a company’s return policy.
 
