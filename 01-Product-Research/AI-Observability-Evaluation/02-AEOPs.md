@@ -56,4 +56,4 @@ Imagine an AI assistant that answers questions about a company’s return policy
 
 Gartner says these tools can be bought as **stand-alone products** or included as part of broader AI application development platforms. The listings on the page illustrate that the category is broad: some products emphasize LLM and agent tracing, evaluations, and prompt debugging; others come from more general application-monitoring platforms; and some focus more on governance or production reliability. The page lists ratings and vendor descriptions, but those alone don’t establish which product is best for a particular organization.
 
-In short, **AEOPs help teams test whether AI behaves as intended, inspect how it behaved in practice, and use what they learn to improve reliability and alignment over time**.
+In short, **AEOPs help teams test whether AI behaves as intended, inspect how it behaved in practice, and use what they learn to improve reliability and alignment over time**. 
