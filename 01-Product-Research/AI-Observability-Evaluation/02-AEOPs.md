@@ -50,6 +50,6 @@ Imagine an AI assistant that answers questions about a company’s return policy
 
 - An eval might check whether it gives the right refund window for a set of test questions.
 - Observability might record the user’s request, the policy document retrieved, the model’s answer, response time, and any errors.
-- If monitoring shows that answers are failing when a new policy document is involved, the team can add those cases to its eval set, fix the retrieval or prompt, and rerun the tests. 
+- If monitoring shows that answers are failing when a new policy document is involved, the team can add those cases to its eval set, fix the retrieval or prompt, and rerun the tests.
 
 In short, **AEOPs help teams test whether AI behaves as intended, inspect how it behaved in practice, and use what they learn to improve reliability and alignment over time**. 
