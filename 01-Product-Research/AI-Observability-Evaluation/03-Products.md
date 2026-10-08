@@ -17,3 +17,4 @@ Microsoft Foundry addresses challenges such as data integration, model governanc
 Logfire includes purose-built features for AI workloads such as conversion panels, token tracking, cost monitoring, tool call inspection, and integration with Pydantic Evals for systematic model evaluation. It also includes Pydantic AI Gateway for multi-provider LLM routing, cost limits, and failover management. Observability data is queryable via PostgreSQL-compatible SQL, and is accessible to AI coding agents via an MCP server. SDKs are available for Python, TypeScript, and Rust.
 
 Logfire is available as a managed cloud service or self-hosted for enterprise compliance requirements.
+
