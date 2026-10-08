@@ -37,3 +37,9 @@ It offers features such as automated anomaly detection, distributed tracing, cus
 **Confident AI** is a software designed to assess and enhance the reliability of artificial intelligence models in production environments. The software identifies vulnerabilities in deployed models, detects risky predictions, and provides actionable insights to improve model quality and robustness. It offers monitoring capabilities to track model performance and flag instances where models are less likely to be trustworthy. 
 
 Confident AI addresses business challenges related to the consistent performance and safety of AI applications, supporting organizations in maintaining AI systems that meet operational standards and reducing the risk of incorrect or unreliable outputs. The software aims to support better decision-making processes by delivering insights into model reliability and helping mitigate potential failures in AI-driven workflows.
+
+### Maxim AI
+
+**Maxim AI** has an evals product. It is an end-to-end AI evaluation and observability infrastructure for modern AI teams. Its collaborative tooling spans the entire AI development lifecycle, helping engineering and product teams simulate, evaluate, and monitor AI agents - enabling them to ship with the speed, quality, and confidence required for real-world deployment.
+
+
