@@ -42,4 +42,6 @@ Confident AI addresses business challenges related to the consistent performance
 
 **Maxim AI** has an evals product. It is an end-to-end AI evaluation and observability infrastructure for modern AI teams. Its collaborative tooling spans the entire AI development lifecycle, helping engineering and product teams simulate, evaluate, and monitor AI agents - enabling them to ship with the speed, quality, and confidence required for real-world deployment.
 
+### HoneyHive 
 
+HoneyHive is a software designed to streamline the workflow for product teams by offering tools to manage documentation, communication, and coordination within a project. The software facilitates the tracking of tasks, aggregation of feedback, and sharing of project information to improve transparency and efficiency among team members. It provides customizable templates and integrates with external platforms to ensure relevant product data is accessible in a central location. HoneyHive addresses the business problem of fragmented project information and inefficient collaboration by offering a structured environment for organizing technical requirements, discussions, and progress updates.
