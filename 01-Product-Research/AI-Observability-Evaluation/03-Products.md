@@ -45,3 +45,8 @@ Confident AI addresses business challenges related to the consistent performance
 ### HoneyHive 
 
 **HoneyHive** is a software designed to streamline the workflow for product teams by offering tools to manage documentation, communication, and coordination within a project. The software facilitates the tracking of tasks, aggregation of feedback, and sharing of project information to improve transparency and efficiency among team members. It provides customizable templates and integrates with external platforms to ensure relevant product data is accessible in a central location. HoneyHive addresses the business problem of fragmented project information and inefficient collaboration by offering a structured environment for organizing technical requirements, discussions, and progress updates.
+
+### Opik
+
+**Opik** is a software developed by Comet that provides tools for building and managing AI applications. The software offers a flexible platform for creating AI workflows, enabling users to integrate data, design and optimize models, and monitor experiment results. Opik facilitates collaboration among teams by centralizing code, data, and experiment management in a unified environment. The software addresses challenges in the iterative AI development process by streamlining workflow orchestration, version control, and result tracking. Opik is designed to enhance productivity in AI and machine learning projects through its workflow automation and project management capabilities.
+
