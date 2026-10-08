@@ -9,3 +9,8 @@ Microsoft Foundry addresses challenges such as data integration, model governanc
 ### LangSmith
 
 **LangSmith** is a software designed to support the development, testing, and monitoring of language model applications. The software provides tools for evaluating performance, inspecting outputs, and tracking operations within language-driven systems. LangSmith enables users to analyze model outputs, identify errors, and optimize data flows, facilitating the management of application quality and reliability. By offering instrumentation and debugging capabilities, the software addresses challenges related to building robust and efficient language model-powered applications in business environments.
+
+Pydantic Logfire 
+Pydantic Logfire is full-stack AI observability platform built on OpenTelemetry, designed for teams building LLM applications and AI agents. It provides unified traces across the entire application stack from LLM calls, agent behavior, database queries, API requests, and background tasks - in a single view, eliminating the need for separate AI and backend monitoring tools. Logfire includes purose-built features for AI workloads such as conversion panels, token tracking, cost monitoring, tool call inspection, and integration with Pydantic Evals for systematic model evaluation. It also includes Pydantic AI Gateway for multi-provider LLM routing, cost limits, and failover management. Observability data is queryable via PostgreSQL-compatible SQL, and is accessible to AI coding agents via an MCP server. SDKs are available for Python, TypeScript, and Rust.
+
+Logfire is available as a managed cloud service or self-hosted for enterprise compliance requirements.
