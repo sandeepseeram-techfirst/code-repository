@@ -18,3 +18,6 @@ Logfire includes purose-built features for AI workloads such as conversion panel
 
 Logfire is available as a managed cloud service or self-hosted for enterprise compliance requirements.
 
+Splunk Observability Cloud
+
+Splunk Observability Cloud is a software designed to monitor, analyze, and manage the performance and reliability of applications, infrastructure, and digital systems across cloud and hybrid environments. The software provides real-time visibility into metrics, traces, and logs, enabling teams to detect, investigate, and resolve incidents faster. It offers features such as automated anomaly detection, distributed tracing, customizable dashboards, and integrations with various cloud services. The software helps organizations address operational challenges by facilitating rapid identification of bottlenecks and failures, supporting efficient incident response, and improving system uptime and user experience.
