@@ -24,3 +24,6 @@ Logfire is available as a managed cloud service or self-hosted for enterprise co
 
 It offers features such as automated anomaly detection, distributed tracing, customizable dashboards, and integrations with various cloud services. The software helps organizations address operational challenges by facilitating rapid identification of bottlenecks and failures, supporting efficient incident response, and improving system uptime and user experience.
 
+### Langfuse
+
+Langfuse is a software designed to provide observability and evaluation for large language model applications. It allows developers to monitor prompt and response pairs, aggregate metrics, and track user feedback to gain insights into model behavior and performance. The software supports integrations with multiple programming languages and frameworks, enabling teams to analyze, debug, and iterate on prompts and workflows efficiently. Langfuse offers tools for versioning prompts, managing experiments, and capturing user interactions to facilitate continuous improvement of conversational AI products. By collecting and visualizing relevant usage and quality data, the software aims to streamline development and help businesses optimize their language model applications for production environments.
