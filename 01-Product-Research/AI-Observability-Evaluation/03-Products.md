@@ -70,4 +70,6 @@ It facilitates centralized monitoring, alerting, and analysis by aggregating obs
 
 ### Evidently
 
-**Evidently** is an open-source software that provides tools for monitoring and analyzing machine learning models in production. The software offers features for evaluating data and model quality, tracking model performance over time, and detecting issues such as data or concept drift. Evidently supports teams in addressing model monitoring challenges by offering customizable dashboards, reporting functionalities, and integration capabilities with existing machine learning workflows. The software is designed to help organizations maintain the reliability and accuracy of deployed machine learning models by providing insights into model behavior and supporting informed maintenance decisions.
+**Evidently** is an open-source software that provides tools for monitoring and analyzing machine learning models in production. The software offers features for evaluating data and model quality, tracking model performance over time, and detecting issues such as data or concept drift. 
+
+Evidently supports teams in addressing model monitoring challenges by offering customizable dashboards, reporting functionalities, and integration capabilities with existing machine learning workflows. The software is designed to help organizations maintain the reliability and accuracy of deployed machine learning models by providing insights into model behavior and supporting informed maintenance decisions.
