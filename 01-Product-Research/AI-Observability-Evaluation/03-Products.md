@@ -53,3 +53,4 @@ Confident AI addresses business challenges related to the consistent performance
 ### Arize
 
 **Arize** is a software designed to monitor and evaluate machine learning model performance across training and production environments. The software provides features for tracking metrics, identifying data and model drift, diagnosing model errors, and troubleshooting discrepancies. It supports integrations with multiple machine learning frameworks and allows users to visualize model predictions, performance over time, and anomalies in model outputs. The software addresses the business problem of ensuring models function as intended after deployment and helps organizations maintain reliable and consistent AI solutions as data changes.
+
