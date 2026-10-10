@@ -84,3 +84,9 @@ The software supports integration with various machine learning frameworks and p
 
 **Vertex AI** is a software developed by Google that facilitates the building, deployment, and management of machine learning models in cloud environments. The software integrates tools for data labeling, model training, hyperparameter tuning, and model evaluation, supporting both custom and pre-trained models. It allows users to operationalize models with monitoring and automated deployment features, while providing scalability across various data types and use cases. Vertex AI addresses business challenges related to implementing machine learning solutions by offering a unified platform to streamline workflows, reduce maintenance complexities, and enable version control and collaboration among teams.
 
+### New Relic
+
+**New Relic** is a software that provides observability and monitoring for applications, infrastructure, and digital experiences. The software offers features including real-time performance tracking, error analytics, distributed tracing, and alerting. It enables organizations to monitor and analyze metrics, logs, and traces from distributed systems to facilitate troubleshooting and optimize performance. 
+
+New Relic supports integration with various technologies and cloud services, allowing teams to gain visibility into the health and behavior of their software environments. The software addresses the business problem of maintaining uptime, improving application reliability, and proactively identifying bottlenecks or failures across complex technology stacks.
+
