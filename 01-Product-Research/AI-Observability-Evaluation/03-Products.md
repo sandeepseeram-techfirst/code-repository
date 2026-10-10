@@ -80,3 +80,6 @@ Evidently supports teams in addressing model monitoring challenges by offering c
 
 The software supports integration with various machine learning frameworks and platforms, enabling teams to interpret model predictions, ensure compliance with regulations, and improve trust in automated decision making. Fiddler addresses the business need for visibility and accountability in AI workflows by offering tools for comprehensive model analysis and governance.
 
+### Vertex AI
+
+Vertex AI is a software developed by Google that facilitates the building, deployment, and management of machine learning models in cloud environments. The software integrates tools for data labeling, model training, hyperparameter tuning, and model evaluation, supporting both custom and pre-trained models. It allows users to operationalize models with monitoring and automated deployment features, while providing scalability across various data types and use cases. Vertex AI addresses business challenges related to implementing machine learning solutions by offering a unified platform to streamline workflows, reduce maintenance complexities, and enable version control and collaboration among teams.
