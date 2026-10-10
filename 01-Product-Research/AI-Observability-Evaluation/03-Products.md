@@ -95,3 +95,4 @@ New Relic supports integration with various technologies and cloud services, all
 **Okahu** is a software designed to automate the process of managing and assessing security for engineering teams. The software integrates with development workflows to continuously scan code, cloud configurations, and dependencies for potential security vulnerabilities. It provides actionable insights to help teams prioritize and remediate security issues, aiming to reduce risk exposure and maintain compliance with security standards. 
 
 Okahu emphasizes seamless collaboration between security and engineering teams by offering real-time reporting and integrations with version control systems. The software supports multiple cloud environments and includes features for monitoring and managing security policies across projects, helping organizations enhance their security posture throughout the development lifecycle.
+
