@@ -74,6 +74,8 @@ It facilitates centralized monitoring, alerting, and analysis by aggregating obs
 
 Evidently supports teams in addressing model monitoring challenges by offering customizable dashboards, reporting functionalities, and integration capabilities with existing machine learning workflows. The software is designed to help organizations maintain the reliability and accuracy of deployed machine learning models by providing insights into model behavior and supporting informed maintenance decisions.
 
-###
+### Fiddler
 
-Fiddler is a software that provides machine learning model monitoring, explainability, and analytics for organizations using artificial intelligence systems. The software allows users to track the performance, behavior, and outcomes of their models in real time. Fiddler includes features such as drift detection, bias detection, and root cause analysis, helping users identify issues related to data quality, model fairness, and accuracy. The software supports integration with various machine learning frameworks and platforms, enabling teams to interpret model predictions, ensure compliance with regulations, and improve trust in automated decision making. Fiddler addresses the business need for visibility and accountability in AI workflows by offering tools for comprehensive model analysis and governance.
+**Fiddler** is a software that provides machine learning model monitoring, explainability, and analytics for organizations using artificial intelligence systems. The software allows users to track the performance, behavior, and outcomes of their models in real time. Fiddler includes features such as drift detection, bias detection, and root cause analysis, helping users identify issues related to data quality, model fairness, and accuracy. 
+
+The software supports integration with various machine learning frameworks and platforms, enabling teams to interpret model predictions, ensure compliance with regulations, and improve trust in automated decision making. Fiddler addresses the business need for visibility and accountability in AI workflows by offering tools for comprehensive model analysis and governance.
