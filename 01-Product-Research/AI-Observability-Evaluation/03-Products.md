@@ -102,7 +102,7 @@ Okahu emphasizes seamless collaboration between security and engineering teams b
 
 Openlayer provides features for collaborative analysis, enables teams to log and review experiments, and assists in debugging models before deployment. By offering these capabilities, the software addresses problems related to model reliability and transparency, assisting organizations in ensuring consistent and robust outputs from their machine learning workflows.
 
-### Weave 
+### Weave
 
 **Weave** is the LLMOps solution from Weights & Biases that helps developers deliver AI with confidence by evaluating, monitoring, and iterating on their AI applications. Keep an eye on your AI to improve quality, cost, latency, and safety. AI developers can get started with W&B Weave with just one line of code, and use Weave with any LLM or framework. 
 
