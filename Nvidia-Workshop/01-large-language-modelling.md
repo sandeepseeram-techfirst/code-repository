@@ -6,3 +6,18 @@
 
 3. **config.json** controls model construction. It defines the architecture class and hyperparameters used to build the model before the weights load. It overrides Transformers defaults. Other frameworks, such as NVIDIA NeMo, read or convert the same files to work on the tensors directly. This is why the Hub works as a cross-framework interchange format.
 
+4. BERT-base facts.
+
+* It has 12 layers, a 768 hidden size, 12 attention heads and 110M parameters, against 340M for BERT-large.
+
+It is trained with a masked-language-modeling objective on English text 
+(model card)
+.
+
+Input is capped at 512 tokens after tokenization 
+(NVIDIA NGC)
+.
+
+The model card documents biased predictions that carry over to every fine-tune of it 
+(model card)
+. The instructor's "read intended uses and limitations" advice is meant literally.
