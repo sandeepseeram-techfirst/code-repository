@@ -4,5 +4,5 @@
 
 2. The tokenizer and model must match. The tokenizer holds the vocabulary and special tokens, and it also does truncation and padding. For BERT it is WordPiece with a 30,000-token vocabulary, and it lowercases the text. A wrong tokenizer fails silently, because the model still returns output, just wrong output. A tokenizer is like model weights in that it has an algorithm and a vocabulary, and both are saved and loaded together. 
 
-3. config.json controls model construction. It defines the architecture class and hyperparameters used to build the model before the weights load. It overrides Transformers defaults. Other frameworks, such as NVIDIA NeMo, read or convert the same files to work on the tensors directly. This is why the Hub works as a cross-framework interchange format.
+3. **config.json** controls model construction. It defines the architecture class and hyperparameters used to build the model before the weights load. It overrides Transformers defaults. Other frameworks, such as NVIDIA NeMo, read or convert the same files to work on the tensors directly. This is why the Hub works as a cross-framework interchange format.
 
