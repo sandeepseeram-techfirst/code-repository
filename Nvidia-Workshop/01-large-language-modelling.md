@@ -15,3 +15,9 @@
 * Input is capped at 512 tokens after tokenization.
 
 * The model card documents biased predictions that carry over to every fine-tune of it. The instructor's "read intended uses and limitations" advice is meant literally. 
+
+
+### Masked Language Modeling (MLM)
+Training Goal: Recover the original tokens.
+Augmentation: Among the training data, replace some of the tokens with [MASK] and swap some more with random tokens.
+Objective: Gain bidirectional reasoning skills for per-token tasks.
