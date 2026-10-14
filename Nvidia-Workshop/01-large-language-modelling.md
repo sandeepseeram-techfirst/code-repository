@@ -10,14 +10,8 @@
 
 * It has 12 layers, a 768 hidden size, 12 attention heads and 110M parameters, against 340M for BERT-large.
 
-It is trained with a masked-language-modeling objective on English text 
-(model card)
-.
+* It is trained with a masked-language-modeling objective on English text.
 
-Input is capped at 512 tokens after tokenization 
-(NVIDIA NGC)
-.
+* Input is capped at 512 tokens after tokenization.
 
-The model card documents biased predictions that carry over to every fine-tune of it 
-(model card)
-. The instructor's "read intended uses and limitations" advice is meant literally.
+* The model card documents biased predictions that carry over to every fine-tune of it. The instructor's "read intended uses and limitations" advice is meant literally. 
