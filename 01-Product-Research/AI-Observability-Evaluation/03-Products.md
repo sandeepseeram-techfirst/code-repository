@@ -50,7 +50,7 @@ Confident AI addresses business challenges related to the consistent performance
 
 **Opik** is a software developed by Comet that provides tools for building and managing AI applications. The software offers a flexible platform for creating AI workflows, enabling users to integrate data, design and optimize models, and monitor experiment results. Opik facilitates collaboration among teams by centralizing code, data, and experiment management in a unified environment. The software addresses challenges in the iterative AI development process by streamlining workflow orchestration, version control, and result tracking. Opik is designed to enhance productivity in AI and machine learning projects through its workflow automation and project management capabilities.
 
-### Arize 
+### Arize
 
 **Arize** is a software designed to monitor and evaluate machine learning model performance across training and production environments. The software provides features for tracking metrics, identifying data and model drift, diagnosing model errors, and troubleshooting discrepancies. It supports integrations with multiple machine learning frameworks and allows users to visualize model predictions, performance over time, and anomalies in model outputs. The software addresses the business problem of ensuring models function as intended after deployment and helps organizations maintain reliable and consistent AI solutions as data changes.
 
