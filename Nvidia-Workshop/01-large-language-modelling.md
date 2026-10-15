@@ -26,3 +26,6 @@ Objective: Gain bidirectional reasoning skills for per-token tasks.
 Training Goal: Predict in if sentence A follows sentence B.
 Augmentation: Lump together sentence pairs, with 50% chance of A and B appearing in that order in the dataset.
 Objective: Enforce long-span reasoning and endow the first token with general classification skills.
+
+Zero-Shot Inference: A model is asked to predict things that it was never specifically trained to predict.
+Few-Shot Inference: A model is asked to predict things that have come up in training (or are exemplified in the context), but the amount of training done on this category of data is aggressively limited.
