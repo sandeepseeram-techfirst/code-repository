@@ -21,3 +21,8 @@
 Training Goal: Recover the original tokens.
 Augmentation: Among the training data, replace some of the tokens with [MASK] and swap some more with random tokens.
 Objective: Gain bidirectional reasoning skills for per-token tasks.
+
+### Next-Sentence Prediction (NSP)
+Training Goal: Predict in if sentence A follows sentence B.
+Augmentation: Lump together sentence pairs, with 50% chance of A and B appearing in that order in the dataset.
+Objective: Enforce long-span reasoning and endow the first token with general classification skills.
