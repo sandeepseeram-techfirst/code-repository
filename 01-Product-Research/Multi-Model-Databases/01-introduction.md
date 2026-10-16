@@ -6,3 +6,5 @@ It groups databases that combine several data models in one engine, along with t
 * Postgres-based layers: Gel, Xata and CedarDB build on PostgreSQL or stay compatible with it. They add typing, branching, or combined transactional and analytical workloads.
 
 * Compatibility and abstraction layers: FerretDB gives a MongoDB-style interface over another backend, and Prisma is an ORM over SQL databases.
+
+* Versioned data: Dolt, hosted by DoltHub, applies Git-style workflows to data.
