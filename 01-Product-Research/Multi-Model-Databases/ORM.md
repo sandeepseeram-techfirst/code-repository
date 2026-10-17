@@ -1,4 +1,4 @@
-## ORM
+## ORM (Object-Relational Mapper)
 
 An ORM (Object-Relational Mapper) lets you work with a SQL database using normal code, such as objects and functions, so you don't have to write SQL by hand.
 
