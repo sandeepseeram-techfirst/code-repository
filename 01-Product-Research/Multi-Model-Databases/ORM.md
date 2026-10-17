@@ -7,7 +7,8 @@ Imagine a database that only speaks "SQL", a strict language like SELECT * FROM 
 
 Your app is written in something like TypeScript or Python. **An ORM sits between them as a translator.**
 
-You write something like db.user.findMany({ where: { age: { gt: 15 } } }). The ORM turns that into the SQL, sends it to the database, and hands the results back as ordinary objects in your language.
+You write something like db.user.findMany({ where: { age: { gt: 15 } } }). 
+The ORM turns that into the SQL, sends it to the database, and hands the results back as ordinary objects in your language.
 
 Why people use one
 Less SQL typing: Common tasks such as create, read, update and delete become short function calls.
