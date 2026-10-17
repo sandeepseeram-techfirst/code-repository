@@ -5,7 +5,7 @@ An ORM (Object-Relational Mapper) lets you work with a SQL database using normal
 ### The translator analogy
 Imagine a database that only speaks "SQL", a strict language like SELECT * FROM users WHERE age > 15;. 
 
-Your app is written in something like TypeScript or Python. An ORM sits between them as a translator.
+Your app is written in something like TypeScript or Python. **An ORM sits between them as a translator.**
 
 You write something like db.user.findMany({ where: { age: { gt: 15 } } }). The ORM turns that into the SQL, sends it to the database, and hands the results back as ordinary objects in your language.
 
