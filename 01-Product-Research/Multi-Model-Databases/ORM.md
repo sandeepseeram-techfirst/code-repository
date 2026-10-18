@@ -10,7 +10,8 @@ Your app is written in something like TypeScript or Python. **An ORM sits betwee
 You write something like db.user.findMany({ where: { age: { gt: 15 } } }). 
 The ORM turns that into the SQL, sends it to the database, and hands the results back as ordinary objects in your language.
 
-Why people use one
+### Why people use one
+
 Less SQL typing: Common tasks such as create, read, update and delete become short function calls.
 
 Fewer mistakes: Your editor can autocomplete column names and flag typos before the app runs.
