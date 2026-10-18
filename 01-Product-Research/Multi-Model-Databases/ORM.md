@@ -18,7 +18,7 @@ The ORM turns that into the SQL, sends it to the database, and hands the results
 
 * Table changes are tracked: Many ORMs include migrations, which are scripted, versioned changes to your tables, such as adding a column.
 
-Easier to switch databases: The same code can often run on different SQL databases.
+* Easier to switch databases: The same code can often run on different SQL databases.
 
 ### The downsides
 Complex queries can be awkward to express, or the ORM can generate slow SQL behind your back. You still need to understand SQL to debug problems.
