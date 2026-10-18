@@ -2,7 +2,7 @@
 
 An ORM (Object-Relational Mapper) lets you work with a SQL database using normal code, such as objects and functions, so you don't have to write SQL by hand.
 
-### The translator analogy
+### The translator analogy 
 Imagine a database that only speaks "SQL", a strict language like SELECT * FROM users WHERE age > 15;. 
 
 Your app is written in something like TypeScript or Python. **An ORM sits between them as a translator.**
