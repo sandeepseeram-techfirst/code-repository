@@ -20,7 +20,5 @@ Table changes are tracked: Many ORMs include migrations, which are scripted, ver
 
 Easier to switch databases: The same code can often run on different SQL databases.
 
-The downsides
-Complex queries can be awkward to express, or the ORM can generate slow SQL behind your back.
-
-You still need to understand SQL to debug problems.
+### The downsides
+Complex queries can be awkward to express, or the ORM can generate slow SQL behind your back. You still need to understand SQL to debug problems.
