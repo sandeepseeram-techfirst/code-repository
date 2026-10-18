@@ -16,7 +16,7 @@ The ORM turns that into the SQL, sends it to the database, and hands the results
 
 * Fewer mistakes: Your editor can autocomplete column names and flag typos before the app runs.
 
-Table changes are tracked: Many ORMs include migrations, which are scripted, versioned changes to your tables, such as adding a column.
+* Table changes are tracked: Many ORMs include migrations, which are scripted, versioned changes to your tables, such as adding a column.
 
 Easier to switch databases: The same code can often run on different SQL databases.
 
