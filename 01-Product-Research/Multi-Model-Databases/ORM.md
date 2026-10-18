@@ -12,7 +12,7 @@ The ORM turns that into the SQL, sends it to the database, and hands the results
 
 ### Why people use one
 
-Less SQL typing: Common tasks such as create, read, update and delete become short function calls.
+* Less SQL typing: Common tasks such as create, read, update and delete become short function calls.
 
 Fewer mistakes: Your editor can autocomplete column names and flag typos before the app runs.
 
