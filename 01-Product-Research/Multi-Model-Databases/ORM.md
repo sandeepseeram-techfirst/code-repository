@@ -14,7 +14,7 @@ The ORM turns that into the SQL, sends it to the database, and hands the results
 
 * Less SQL typing: Common tasks such as create, read, update and delete become short function calls.
 
-Fewer mistakes: Your editor can autocomplete column names and flag typos before the app runs.
+* Fewer mistakes: Your editor can autocomplete column names and flag typos before the app runs.
 
 Table changes are tracked: Many ORMs include migrations, which are scripted, versioned changes to your tables, such as adding a column.
 
