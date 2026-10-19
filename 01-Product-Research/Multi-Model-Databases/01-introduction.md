@@ -7,4 +7,4 @@ It groups databases that combine several data models in one engine, along with t
 
 * Compatibility and abstraction layers: FerretDB gives a MongoDB-style interface over another backend, and Prisma is an ORM over SQL databases.
 
-* Versioned data: Dolt, hosted by DoltHub, applies Git-style workflows to data.
+* Versioned data: Dolt, hosted by DoltHub, applies Git-style workflows to data. 
