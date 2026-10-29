@@ -7,7 +7,7 @@
         "@browserbasehq/mcp-server-browserbase",
         "--modelName", 
         "ollama/llama3.2:8b"
-      ],
+      ], 
       "env": {
         "BROWSERBASE_API_KEY": "your-browserbase-api-key",
         "BROWSERBASE_PROJECT_ID": "your-browserbase-project-id",
