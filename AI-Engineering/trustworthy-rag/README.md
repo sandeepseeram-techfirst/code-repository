@@ -8,7 +8,7 @@ Before you start, grab your API keys for LlamaParse and TLM
 - [Cleanlab TLM API Key](https://tlm.cleanlab.ai/)
 
 ---
-## Setup and installations
+## Setup and installations 
 
 **Setup Environment**:
 - Paste your API keys by creating a `.env`
