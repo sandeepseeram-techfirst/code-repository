@@ -24,5 +24,3 @@ Before you start, grab your API keys for LlamaParse and TLM
 ```bash
    streamlit run app.py
 ```
-
- 
