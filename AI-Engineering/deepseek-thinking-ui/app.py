@@ -1,7 +1,7 @@
 import re
 import base64
 import streamlit as st
-from ollama import chat
+from ollama import chat 
 
 # Set Streamlit page configuration (optional)
 st.set_page_config(page_title="Ollama Streaming Chat", layout="centered")
