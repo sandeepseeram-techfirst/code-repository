@@ -7,7 +7,7 @@ import re
     description="Provides the tangent of a number",
     version="1.0.0"
 )
-class TangentAgent(A2AServer):
+class TangentAgent(A2AServer): 
     
     @skill(
         name="Get Tangent",
