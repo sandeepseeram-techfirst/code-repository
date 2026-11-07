@@ -8,7 +8,7 @@ class AnamService:
     """Service for interacting with Anam AI API."""
 
     def __init__(self):
-        """Initialize Anam AI service."""
+        """Initialize Anam AI service.""" 
         self.api_key = settings.anam_api_key
         self.base_url = settings.anam_api_base_url
         self.headers = {
