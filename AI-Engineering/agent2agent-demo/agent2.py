@@ -7,7 +7,7 @@ import re
     description="Provides the cosine of a number",
     version="1.0.0"
 )
-class CosineAgent(A2AServer):
+class CosineAgent(A2AServer): 
     
     @skill(
         name="Get Cos",
