@@ -4,7 +4,7 @@ draft_documentation:
     The main goal is {goal}. Using only verified information from the codebase
     analysis. Ignore images, videos, and other media files.
 
-    Project overview
+    Project overview 
     {overview}
 
     High level documentation description for {title}
