@@ -80,7 +80,7 @@ new_data = pd.read_csv('path/to/new_data.csv')
 
 # Make predictions
 predictions = model.predict(new_data)
-print(predictions)
+print(predictions) 
 ```
 
 ## ❓ Troubleshooting
