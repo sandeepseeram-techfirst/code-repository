@@ -7,7 +7,7 @@ from crewai.flow.flow import Flow, listen, start
 from utils import remove_readonly
 from crew import initialize_planning_crew, initialize_documentation_crew
 
-class DocumentationState(BaseModel):
+class DocumentationState(BaseModel): 
     """
     State for the documentation flow
     """
