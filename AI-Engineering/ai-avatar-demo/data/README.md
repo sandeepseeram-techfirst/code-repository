@@ -15,7 +15,7 @@ If you want to use your own data, you must generate a `chunked-docs.json` file w
 To ingest the `chunked-docs.json` file into the Zep knowledge graph:
 
 ```bash
-python scripts/ingest_to_graph.py
+python scripts/ingest_to_graph.py 
 ```
 
 After running the script, make sure to check the Zep dashboard and wait a few minutes for the data to be fully processed and available for use.
