@@ -7,7 +7,7 @@ import litserve as ls
 from crewai_tools import SerperDevTool
 
 # If you'd like, you can use a local LLM as well through Ollama. Do this:
-# ollama pull qwen3 in the command line.
+# ollama pull qwen3 in the command line. 
 
 # Uncomment the following line and also the llm=llm line in the Agents definitions.
 # llm = LLM(model="ollama/qwen3")
