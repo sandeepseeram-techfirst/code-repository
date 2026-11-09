@@ -3,7 +3,7 @@ import math
 import re
 
 @agent(
-    name="Cosine Agent", 
+    name="Cosine Agent",
     description="Provides the cosine of a number",
     version="1.0.0"
 )
