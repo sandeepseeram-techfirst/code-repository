@@ -4,7 +4,7 @@ from crewai import Agent, Task, Crew, LLM
 from crewai_tools import SerperDevTool
 from dotenv import load_dotenv
 
-# Load environment variables 
+# Load environment variables
 load_dotenv()
 
 # Streamlit page config
