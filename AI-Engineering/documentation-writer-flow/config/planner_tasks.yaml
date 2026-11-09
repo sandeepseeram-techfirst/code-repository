@@ -3,7 +3,7 @@ analyze_codebase:
     Analyze the codebase at {repo_path} to create a developer-focused
     technical overview
 
-    1. Map out the core architecture and components
+    1. Map out the core architecture and components 
 
     2. Identify key classes, functions and their interactions
 
