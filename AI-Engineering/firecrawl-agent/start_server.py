@@ -1,7 +1,7 @@
 from beam import Image, Pod
 
 def load_model():
-    import subprocess 
+    import subprocess
     import time
 
     subprocess.Popen(["ollama", "serve"])
