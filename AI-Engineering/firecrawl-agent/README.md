@@ -142,5 +142,3 @@ workflow = CorrectiveRAGWorkflow(
     llm=llm
 )
 ```
-
-
