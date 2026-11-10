@@ -9,7 +9,7 @@ from llama_index.core import VectorStoreIndex, SimpleDirectoryReader
 from llama_index.llms.openai import OpenAI
 import time
 import uuid
-import tempfile
+import tempfile 
 import gc
 import base64
 import qdrant_client
