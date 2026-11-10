@@ -5,10 +5,10 @@ The project uses a trustworthy language model from Cleanlab (TLM) that prvides a
 Before you start, grab your API keys for LlamaParse and TLM 
 
 - [LlamaParse API Key](https://docs.cloud.llamaindex.ai/llamacloud/getting_started/api_key)
-- [Cleanlab TLM API Key](https://tlm.cleanlab.ai/) 
+- [Cleanlab TLM API Key](https://tlm.cleanlab.ai/)
 
 ---
-## Setup and installations 
+## Setup and installations  
 
 **Setup Environment**:
 - Paste your API keys by creating a `.env`
