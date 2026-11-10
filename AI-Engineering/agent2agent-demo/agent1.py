@@ -7,7 +7,7 @@ import re
     description="Provides the sine of a number",
     version="1.0.0"
 )
-class SineAgent(A2AServer):
+class SineAgent(A2AServer): 
     
     @skill(
         name="Get Sine",
