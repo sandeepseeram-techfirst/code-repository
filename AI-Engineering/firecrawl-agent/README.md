@@ -143,19 +143,4 @@ workflow = CorrectiveRAGWorkflow(
 )
 ```
 
-## Contributing
-
-Contributions are welcome! Please feel free to submit a pull request. For major changes, please open an issue first to discuss what you would like to change.
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Acknowledgments
-
-- [LlamaIndex](https://github.com/run-llama/llama_index) for the RAG framework
-- [Beam](https://github.com/beam-cloud/beta9/) for deployment
-- [FireCrawl](https://firecrawl.dev/) for web scraping capabilities
-- [Streamlit](https://streamlit.io/) for the web interface
-- [Milvus](https://milvus.io/) for vector storage
 
