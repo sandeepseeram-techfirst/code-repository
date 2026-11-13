@@ -1,9 +1,5 @@
 # AI Governance, Managing AI Risk
 
-**Source:** TrustArc webinar deck, 22 slides, © 2024. Speakers: Joanne Furtsch (VP Privacy Knowledge, TrustArc), Gary Edwards (Co-founder, Golfdale Consulting) and Kristen Nosky (VP Product Management, TrustArc).
-
-**Nature of the deck:** It is a vendor webinar. It mixes survey data and regulatory context with a product pitch for TrustArc's platform. It has no model-level or infrastructure content. The technical value is in the governance workflow, the control mapping, and the risk-scoring and inventory design patterns.
-
 ***
 
 ## 1. Core Thesis
