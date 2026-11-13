@@ -5,7 +5,7 @@
 ## 1. Core Thesis
 - AI governance should extend existing privacy programs, not replace them.   
 
-**"incorporate AI into your existing privacy policies and procedures."**
+**"Incorporate AI into your existing privacy policies and procedures."**
 
 - Principles-based approaches beat rule-by-rule compliance. The deck says "culture beats strategy" and "principles beat rules," and ties principles-based adoption to the highest privacy competence.
 - Measurement matters more than anecdote. Two out of three companies measure privacy outcomes, and those that do perform significantly better at maintaining stakeholder trust.
