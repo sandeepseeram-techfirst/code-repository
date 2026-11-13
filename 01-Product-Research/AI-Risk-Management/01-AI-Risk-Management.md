@@ -7,7 +7,10 @@
 
 **"Incorporate AI into your existing privacy policies and procedures."**
 
-- Principles-based approaches beat rule-by-rule compliance. The deck says "culture beats strategy" and "principles beat rules," and ties principles-based adoption to the highest privacy competence.
+- Principles-based approaches beat rule-by-rule compliance.  
+
+"culture beats strategy" and "principles beat rules," and ties principles-based adoption to the highest privacy competence.
+
 - Measurement matters more than anecdote. Two out of three companies measure privacy outcomes, and those that do perform significantly better at maintaining stakeholder trust.
 - AI adoption correlates with privacy maturity. Early AI adopters are also top performers in privacy competence.
 
