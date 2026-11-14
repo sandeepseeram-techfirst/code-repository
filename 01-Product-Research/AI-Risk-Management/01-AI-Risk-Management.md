@@ -86,7 +86,7 @@ This is a standard GRC (governance, risk and compliance) loop: inventory, classi
 6. **Standards are a baseline.** The standards that matter converge on four: the EU AI Act, NIST AI RMF, ISO/IEC 42001 and OECD AI Principles.
 7. **KPIs are evolving.** The deck notes privacy KPIs are growing. It stresses measuring outcomes and benchmarking against peers.
 
-## 7. Limitations of the Deck
+## 7. Limitations 
 
 - It contains no model-level technical controls such as bias testing methods, drift monitoring, explainability, data lineage or guardrail implementations.
 - The survey charts on standards and KPIs are described only in captions. Their underlying figures are not in the text.
