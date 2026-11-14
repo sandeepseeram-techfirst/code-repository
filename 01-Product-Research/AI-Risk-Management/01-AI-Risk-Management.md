@@ -54,9 +54,6 @@ The deck groups the steps into four phases: Requirements, Risk, Compliance and C
 
 This is a standard GRC (governance, risk and compliance) loop: inventory, classify, assess, mitigate, monitor, report, attest.
 
-## 5. Technical Architecture of the Pitched Platform
-
-The deck maps each phase to a TrustArc module.
 
 ### Requirements (Nymity Research)
 - A regulatory knowledge base with an AI-powered legal navigator. It claims 45,000+ references and 1,000+ laws in Law Tables.
@@ -67,7 +64,7 @@ The deck maps each phase to a TrustArc module.
 - Maps and catalogs third-party AI vendors and the business processes that use them.
 - Uses AI autofill and a library of 800+ vendor records, including popular AI vendors.
 - Calculates a risk score automatically for third-party systems, business processes and records.
-- Produces on-demand reports with a risk score and a control-effectiveness score. Severity is aligned to the EU AI Act and other regulations.
+- Produces on-demand reports with a risk score and a control-effectiveness score. Severity is aligned to the EU AI Act and other regulations. 
 - **Score-triggered workflow:** a pre-built AI risk assessment starts automatically when a risk score crosses a threshold.
 
 ### Compliance (PrivacyCentral)
