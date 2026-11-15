@@ -12,4 +12,5 @@ Forecasting outcomes and decisions.
 * Forecasting inside your AI tools. You can connect it to Claude (claude.ai, Claude Desktop or Claude Code) as an MCP server. The site says Claude can then forecast the outcomes of your decisions and pass along what it knows about you, so the forecast fits your situation. Cursor and Codex integrations are also listed.
 
 ### Market
-Two different kinds of "AI forecasting" are in play here. FutureSearch belongs to the first kind, which uses LLM agents to forecast events. The second kind is classic ML demand and time-series forecasting, which big enterprises run.
+Two different kinds of "AI forecasting" are in play here. 
+**FutureSearch** belongs to the first kind, which uses LLM agents to forecast events. The second kind is classic ML demand and time-series forecasting, which big enterprises run.
