@@ -15,3 +15,4 @@ Forecasting outcomes and decisions.
 Two different kinds of "AI forecasting" are in play here. 
 **FutureSearch** belongs to the first kind, which uses LLM agents to forecast events. 
 The second kind is **classic ML demand and time-series forecasting**, which big enterprises run.
+
