@@ -10,3 +10,6 @@ Forecasting outcomes and decisions.
 * Its example questions include a probability ("would an agent steal frontier model weights before 2030?"), a number ("Anthropic's ARR at year end"), a date ("when do Ford's US EV sales pass 250,000 a year?"), a pick from options ("next president of France"), and the effect of a policy ("how much does weekday traffic fall if Chicago charges $9 or $15 to drive downtown?").
 
 * Forecasting inside your AI tools. You can connect it to Claude (claude.ai, Claude Desktop or Claude Code) as an MCP server. The site says Claude can then forecast the outcomes of your decisions and pass along what it knows about you, so the forecast fits your situation. Cursor and Codex integrations are also listed.
+
+### Market 
+Two different kinds of "AI forecasting" are in play here. FutureSearch belongs to the first kind, which uses LLM agents to forecast events. The second kind is classic ML demand and time-series forecasting, which big enterprises run.
