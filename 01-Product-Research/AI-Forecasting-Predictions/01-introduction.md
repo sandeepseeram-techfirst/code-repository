@@ -21,8 +21,8 @@ They use LLM agents that reason over evidence and output a scored prediction. On
 
 1. Standalone LLM workflows that work from encoded time series or event context.
 
-Tool- and retrieval-augmented agents that pull in external evidence. Most event forecasters, likely including FutureSearch, are here.
+2. Tool- and retrieval-augmented agents that pull in external evidence. Most event forecasters, likely including FutureSearch, are here.
 
-Hybrid systems that pair LLMs with statistical or foundation models.
+3. Hybrid systems that pair LLMs with statistical or foundation models.
 
 A common technique is to run the model several times and average the predictions. One study averaged five predictions per question to reduce outlier noise.
