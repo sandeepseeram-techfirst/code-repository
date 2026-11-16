@@ -16,3 +16,13 @@ Two different kinds of "AI forecasting" are in play here.
 **FutureSearch** belongs to the first kind, which uses LLM agents to forecast events. 
 The second kind is **classic ML demand and time-series forecasting**, which big enterprises run.
 
+### How event-forecasting services work
+They use LLM agents that reason over evidence and output a scored prediction. One 2026 survey sorts them into three types.
+
+1. Standalone LLM workflows that work from encoded time series or event context.
+
+Tool- and retrieval-augmented agents that pull in external evidence. Most event forecasters, likely including FutureSearch, are here.
+
+Hybrid systems that pair LLMs with statistical or foundation models.
+
+A common technique is to run the model several times and average the predictions. One study averaged five predictions per question to reduce outlier noise.
