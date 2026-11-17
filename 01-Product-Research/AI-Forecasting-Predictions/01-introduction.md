@@ -29,7 +29,7 @@ A common technique is to run the model several times and average the predictions
 
 ### How they're evaluated
 
-1. Brier score. This is the mean squared error between forecast probabilities and outcomes, so lower is better. In one study on 464 Metaculus questions, o3 scored 0.1352. That beat the human crowd at 0.149 but lagged the 0.121 score from a superforecaster-style comparison. Frontier models did better than the crowd but still trailed expert forecasters.
+1. **Brier score.** This is the mean squared error between forecast probabilities and outcomes, so lower is better. In one study on 464 Metaculus questions, o3 scored 0.1352. That beat the human crowd at 0.149 but lagged the 0.121 score from a superforecaster-style comparison. Frontier models did better than the crowd but still trailed expert forecasters.
 
 ForecastBench. The Forecasting Research Institute runs it as an automated benchmark. It ingests new questions nightly and starts a new round every two weeks, sampling 500 questions for LLMs and 200 for humans. It uses a difficulty-adjusted Brier score so forecasters who answer different questions can be compared fairly. Its questions mix prediction markets with official statistics.
 
