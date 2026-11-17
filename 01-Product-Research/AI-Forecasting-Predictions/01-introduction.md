@@ -26,3 +26,12 @@ They use LLM agents that reason over evidence and output a scored prediction. On
 3. Hybrid systems that pair LLMs with statistical or foundation models.
 
 A common technique is to run the model several times and average the predictions. One study averaged five predictions per question to reduce outlier noise.
+
+### How they're evaluated
+Brier score. This is the mean squared error between forecast probabilities and outcomes, so lower is better. In one study on 464 Metaculus questions, o3 scored 0.1352. That beat the human crowd at 0.149 but lagged the 0.121 score from a superforecaster-style comparison. Frontier models did better than the crowd but still trailed expert forecasters.
+
+ForecastBench. The Forecasting Research Institute runs it as an automated benchmark. It ingests new questions nightly and starts a new round every two weeks, sampling 500 questions for LLMs and 200 for humans. It uses a difficulty-adjusted Brier score so forecasters who answer different questions can be compared fairly. Its questions mix prediction markets with official statistics.
+
+Metaculus FutureEval and Prophet Arena. FutureEval runs a live bot tournament and a model leaderboard. Prophet Arena scores calibration and accuracy against the market.
+
+Avoiding contamination. A model trained on post-event data could simply remember the answer, so these benchmarks use live questions that resolve later. The survey still names measurement as a central limitation. It calls for better calibration under distribution shift, live evaluation that resists contamination, and reporting cost alongside accuracy.
