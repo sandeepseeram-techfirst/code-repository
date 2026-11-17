@@ -36,3 +36,4 @@ A common technique is to run the model several times and average the predictions
 3. **Metaculus FutureEval and Prophet Arena.** FutureEval runs a live bot tournament and a model leaderboard. Prophet Arena scores calibration and accuracy against the market.
 
 Avoiding contamination. A model trained on post-event data could simply remember the answer, so these benchmarks use live questions that resolve later. The survey still names measurement as a central limitation. It calls for better calibration under distribution shift, live evaluation that resists contamination, and reporting cost alongside accuracy.
+
