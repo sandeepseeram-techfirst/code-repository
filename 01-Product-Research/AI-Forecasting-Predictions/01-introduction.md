@@ -41,5 +41,5 @@ Avoiding contamination. A model trained on post-event data could simply remember
 
 1. Data Analysis: AI Predictions tools can analyze vast amounts of historical data to identify trends and patterns that may influence future events.
 2. Forecasting: These tools utilize advanced algorithms to create forecasts, helping users make informed decisions based on predicted outcomes.
-Machine Learning: AI Predictions employ machine learning techniques to continuously improve the accuracy of predictions as more data becomes available.
+3. Machine Learning: AI Predictions employ machine learning techniques to continuously improve the accuracy of predictions as more data becomes available.
 Scenario Simulation: Users can run different scenarios to understand how various factors might impact outcomes, enhancing strategic planning.
