@@ -37,3 +37,9 @@ A common technique is to run the model several times and average the predictions
 
 Avoiding contamination. A model trained on post-event data could simply remember the answer, so these benchmarks use live questions that resolve later. The survey still names measurement as a central limitation. It calls for better calibration under distribution shift, live evaluation that resists contamination, and reporting cost alongside accuracy.
 
+### AI Predictions Core Features
+
+1. Data Analysis: AI Predictions tools can analyze vast amounts of historical data to identify trends and patterns that may influence future events.
+Forecasting: These tools utilize advanced algorithms to create forecasts, helping users make informed decisions based on predicted outcomes.
+Machine Learning: AI Predictions employ machine learning techniques to continuously improve the accuracy of predictions as more data becomes available.
+Scenario Simulation: Users can run different scenarios to understand how various factors might impact outcomes, enhancing strategic planning.
