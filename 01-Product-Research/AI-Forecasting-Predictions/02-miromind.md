@@ -8,5 +8,5 @@ The platform operates on MiroMind OS, which manages complex problem-solving thro
 * Verifiable Accuracy (Achieving 99% cumulative accuracy on 300-step reasoning chains)
 * System 2 Thinking (Deliberate logical deduction over rapid pattern matching)
 * MiroMind OS (Operating system for managing state, memory, and reasoning policy)
-DAG Reasoning Protocol (Supports Branch, Rollback, and Replan functions)
+* DAG Reasoning Protocol (Supports Branch, Rollback, and Replan functions)
 Self-Evolution (Continuous improvement through internal SWE-bench and self-surgery capabilities)
