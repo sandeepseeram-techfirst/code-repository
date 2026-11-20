@@ -6,7 +6,7 @@ A model trained on neat, centred examples struggles when real inputs arrive shif
 
 Collecting and labelling data is expensive, and training data is often cleaner and more uniform than what the model will see in use. Augmentation adds the missing variation cheaply, which reduces overfitting and makes the model more robust to shifts, angles, lighting or noise.
 
-### What are common data augmentation techniques?
+### What are common data augmentation techniques? 
 For images: flips, rotations, crops, colour changes, cutout and mixup. 
 For text: synonym replacement, back-translation and paraphrasing. 
 For audio: time shift, pitch change, added noise and spectrogram masking. 
