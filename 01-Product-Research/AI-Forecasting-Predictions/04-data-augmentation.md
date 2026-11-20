@@ -12,4 +12,4 @@ For text: synonym replacement, back-translation and paraphrasing.
 For audio: time shift, pitch change, added noise and spectrogram masking. 
 For time series: jitter, scaling and window slicing. For tables: oversampling such as SMOTE.
 
-* Split the data first and augment only the training set, so validation and test data reflect what the model will meet in use. Test-time augmentation, averaging predictions over several variants of one input, is a separate technique for prediction.
+* Split the data first and augment only the training set, so validation and test data reflect what the model will meet in use. Test-time augmentation, averaging predictions over several variants of one input, is a separate technique for prediction. 
