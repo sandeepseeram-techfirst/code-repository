@@ -5,3 +5,4 @@
 A model trained on neat, centred examples struggles when real inputs arrive shifted, tilted or noisy. Data augmentation fixes that by adding altered copies of the training data.
 
 Collecting and labelling data is expensive, and training data is often cleaner and more uniform than what the model will see in use. Augmentation adds the missing variation cheaply, which reduces overfitting and makes the model more robust to shifts, angles, lighting or noise.
+
