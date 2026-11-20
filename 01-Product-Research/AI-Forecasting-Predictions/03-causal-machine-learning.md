@@ -13,3 +13,5 @@ A predictive model can be excellent at forecasting scrap, churn or demand withou
 Causal work starts with a counterfactual question: what would likely change if we changed X while other relevant factors were accounted for?
 
 **Causal conclusions depend on the design, available variables, assumptions and data support. A responsible workflow should make those limitations explicit rather than presenting every association as causal.**
+
+Causal analysis helps determine which levers are plausible interventions. Decision Intelligence then combines that evidence with expected impact, constraints and execution.
