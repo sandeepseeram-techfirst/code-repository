@@ -11,3 +11,5 @@ Two different questions need two different model types:
 A predictive model can be excellent at forecasting scrap, churn or demand without telling you which intervention will improve it. 
 
 Causal work starts with a counterfactual question: what would likely change if we changed X while other relevant factors were accounted for?
+
+**Causal conclusions depend on the design, available variables, assumptions and data support. A responsible workflow should make those limitations explicit rather than presenting every association as causal.**
