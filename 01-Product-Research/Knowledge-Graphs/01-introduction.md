@@ -1,6 +1,6 @@
 ## Knowledge Graphs
 
-A knowledge graph is a graph-shaped database that stores real-world things and how they connect, so software can reason over context instead of just matching keywords.
+A knowledge graph is a graph-shaped database that stores real-world things and how they connect, so software can reason over context instead of just matching keywords. 
 
 The heart of the knowledge graph is a **knowledge model** – a collection of interlinked descriptions of concepts, entities, relationships and events where: 
 
