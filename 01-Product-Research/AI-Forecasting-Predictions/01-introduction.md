@@ -25,7 +25,7 @@ They use LLM agents that reason over evidence and output a scored prediction. On
 
 3. Hybrid systems that pair LLMs with statistical or foundation models.
 
-A common technique is to run the model several times and average the predictions. One study averaged five predictions per question to reduce outlier noise. 
+A common technique is to run the model several times and average the predictions. One study averaged five predictions per question to reduce outlier noise.
 
 ### How they're evaluated
 
