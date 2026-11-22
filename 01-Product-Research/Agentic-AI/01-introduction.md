@@ -10,3 +10,6 @@ Agent Substrate is built around a few core ideas:
 
 1. Actors, not pods. Each conversation or agent session runs as an isolated "actor" in its own sandbox (gVisor or a microVM). Thousands of these actors share a small pool of warm worker pods instead of consuming a full pod each.
 
+2. Sleep when idle, wake in milliseconds. When an agent is waiting on a human or a model, Agent Substrate snapshots it to storage and frees the worker. The next request routes through the atenet router, and the agent resumes on any warm worker with capacity—reported in as little as 150ms.
+
+3. 
