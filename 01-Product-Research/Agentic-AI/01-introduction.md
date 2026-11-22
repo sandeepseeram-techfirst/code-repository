@@ -13,3 +13,5 @@ Agent Substrate is built around a few core ideas:
 2. Sleep when idle, wake in milliseconds. When an agent is waiting on a human or a model, Agent Substrate snapshots it to storage and frees the worker. The next request routes through the atenet router, and the agent resumes on any warm worker with capacity—reported in as little as 150ms.
 
 3. 10× density. Packing idle agents onto a few warm workers gives roughly 10× higher agent density than standard container runtimes.
+
+4. Zero-trust sandboxing. Every actor and harness gets its own sandbox with no ambient credentials and default-deny egress. A per-agent certificate provides identity, and an egress gateway injects credentials only for policy-allowed calls.
