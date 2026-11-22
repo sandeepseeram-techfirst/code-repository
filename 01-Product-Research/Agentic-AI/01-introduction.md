@@ -19,3 +19,10 @@ Agent Substrate is built around a few core ideas:
 ### The kagent split
 
 **kagent** and **Agent Substrate** divide responsibilities cleanly: kagent decides what, Agent Substrate decides where*
+
+
+| Layer           | Resource      | Responsibility                                                     |
+| --------------- | ------------- | ------------------------------------------------------------------ |
+| kagent          | AgentTemplate | The model, prompt, MCP tools, skills and plugins                   |
+| Agent Substrate | Harness       | The runtime, warm WorkerPool and where snapshots go                |
+| Both            | Agent         | Joins one template to one harness; callers reach it via A2A or MCP |
