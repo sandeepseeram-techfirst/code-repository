@@ -16,3 +16,5 @@ Agent Substrate is built around a few core ideas:
 
 4. Zero-trust sandboxing. Every actor and harness gets its own sandbox with no ambient credentials and default-deny egress. A per-agent certificate provides identity, and an egress gateway injects credentials only for policy-allowed calls.
 
+### The kagent split
+kagent and Agent Substrate divide responsibilities cleanly: kagent decides what, Agent Substrate decides where*
