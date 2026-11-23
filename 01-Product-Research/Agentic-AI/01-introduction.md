@@ -27,4 +27,6 @@ Agent Substrate is built around a few core ideas:
 | Agent Substrate | Harness       | The runtime, warm WorkerPool and where snapshots go                |
 | Both            | Agent         | Joins one template to one harness; callers reach it via A2A or MCP |
 
-Callers reach an Agent over A2A or MCP, and every chat becomes a sandboxed Session running as an Agent Substrate Actor. In short, it is an agent-native scheduler and isolation layer: it treats agents as stateful, mostly-idle, untrusted workloads and optimizes the runtime accordingly.
+Callers reach an Agent over A2A or MCP, and every chat becomes a sandboxed Session running as an Agent Substrate Actor. 
+
+In short, it is an agent-native scheduler and isolation layer: it treats agents as stateful, mostly-idle, untrusted workloads and optimizes the runtime accordingly.
